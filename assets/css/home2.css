@@ -92,8 +92,15 @@
 }
 
 @keyframes float {
-  0%, 100% { transform: translateY(0px); }
-  50% { transform: translateY(-20px); }
+
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-20px);
+  }
 }
 
 .preview-header {
@@ -169,8 +176,13 @@
 }
 
 @keyframes grow {
-  from { height: 0; }
-  to { height: var(--final-height, 60%); }
+  from {
+    height: 0;
+  }
+
+  to {
+    height: var(--final-height, 60%);
+  }
 }
 
 .preview-metrics {
@@ -627,25 +639,25 @@
   .hero-section-2 .row {
     min-height: auto;
   }
-  
+
   .hero-content-2 {
     text-align: center;
     margin-bottom: 3rem;
   }
-  
+
   .hero-stats {
     margin-bottom: 3rem;
   }
-  
+
   .process-step::after {
     display: none;
   }
-  
+
   .cta-actions {
     justify-content: center;
     margin-top: 2rem;
   }
-  
+
   .pricing-card-2.featured {
     transform: none;
   }
@@ -655,42 +667,42 @@
   .hero-content-2 h1 {
     font-size: 2.5rem;
   }
-  
+
   .hero-content-2 .lead {
     font-size: 1.125rem;
   }
-  
+
   .stat-number {
     font-size: 1.5rem;
   }
-  
+
   .feature-card-2,
   .testimonial-card-2,
   .pricing-card-2 {
     padding: 1.5rem;
   }
-  
+
   .feature-icon {
     width: 60px;
     height: 60px;
     font-size: 1.5rem;
   }
-  
+
   .step-number {
     width: 50px;
     height: 50px;
     font-size: 1.25rem;
   }
-  
+
   .amount {
     font-size: 2.5rem;
   }
-  
+
   .cta-actions {
     flex-direction: column;
     align-items: stretch;
   }
-  
+
   .cta-actions .btn {
     width: 100%;
   }
@@ -700,37 +712,37 @@
   .hero-content-2 h1 {
     font-size: 2rem;
   }
-  
-  .hero-stats .row > div {
+
+  .hero-stats .row>div {
     margin-bottom: 1rem;
   }
-  
+
   .feature-card-2,
   .testimonial-card-2,
   .pricing-card-2 {
     padding: 1rem;
   }
-  
+
   .feature-icon {
     width: 50px;
     height: 50px;
     font-size: 1.25rem;
   }
-  
+
   .step-number {
     width: 40px;
     height: 40px;
     font-size: 1rem;
   }
-  
+
   .amount {
     font-size: 2rem;
   }
-  
+
   .preview-content {
     flex-direction: column;
   }
-  
+
   .preview-chart {
     margin-bottom: 1rem;
   }
@@ -758,6 +770,7 @@
     opacity: 0;
     transform: translateY(30px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
@@ -778,7 +791,75 @@
   background-size: 200% 100%;
 }
 
-@keyframes loading {
-  0% { background-position: 200% 0; }
-  100% { background-position: -200% 0; }
+
+
+/* ===== Home 2 New Layout — Dark Mode Fixes ===== */
+
+/* White/light sections: override background in dark mode */
+[data-theme="dark"] .bg-white,
+[data-theme="dark"] .bg-light {
+  background-color: var(--soft-gray) !important;
+}
+
+/* Headings inside bgwhite / bg-light sections */
+[data-theme="dark"] .bg-white h1,
+[data-theme="dark"] .bg-white h2,
+[data-theme="dark"] .bg-white h3,
+[data-theme="dark"] .bg-white h4,
+[data-theme="dark"] .bg-white h5,
+[data-theme="dark"] .bg-white h6,
+[data-theme="dark"] .bg-light h1,
+[data-theme="dark"] .bg-light h2,
+[data-theme="dark"] .bg-light h3,
+[data-theme="dark"] .bg-light h4,
+[data-theme="dark"] .bg-light h5,
+[data-theme="dark"] .bg-light h6 {
+  color: var(--light-gray) !important;
+}
+
+/* Paragraph / lead text inside bg-white / bg-light sections */
+[data-theme="dark"] .bg-white p,
+[data-theme="dark"] .bg-white .lead,
+[data-theme="dark"] .bg-light p,
+[data-theme="dark"] .bg-light .lead {
+  color: var(--muted-gray) !important;
+}
+
+/* List items inside bg-light / bg-white sections */
+[data-theme="dark"] .bg-light li,
+[data-theme="dark"] .bg-white li {
+  color: var(--muted-gray) !important;
+}
+
+/* expertise-card (advantages grid) in dark mode */
+[data-theme="dark"] .expertise-card {
+  background: var(--soft-gray) !important;
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+[data-theme="dark"] .expertise-card h5 {
+  color: var(--light-gray) !important;
+}
+
+/* stat-item boxes */
+[data-theme="dark"] .stat-item h3 {
+  color: var(--premium-blue) !important;
+}
+
+[data-theme="dark"] .stat-item p {
+  color: var(--muted-gray) !important;
+}
+
+/* floating-badge */
+[data-theme="dark"] .floating-badge {
+  background: var(--soft-gray) !important;
+  color: var(--light-gray) !important;
+}
+
+[data-theme="dark"] .floating-badge small {
+  color: var(--muted-gray) !important;
+}
+
+[data-theme="dark"] .floating-badge .fw-bold {
+  color: var(--light-gray) !important;
 }

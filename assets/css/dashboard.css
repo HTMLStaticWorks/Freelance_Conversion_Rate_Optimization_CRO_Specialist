@@ -42,11 +42,12 @@ body.dashboard-body {
   flex-direction: column;
 }
 
-.sidebar-brand .brand-text {
-  font-family: 'Outfit', sans-serif;
-  letter-spacing: 1px;
-  font-size: 1.1rem;
-  color: var(--dash-text-dark);
+.sidebar-brand .brand-name {
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: var(--saas-navy) !important;
+    transition: all 0.3s ease;
 }
 
 .sidebar-menu {

@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - CRO Optimize</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Manrope:wght@300;400;500;600;700;800&family=Sora:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link href="assets/css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Premium Header -->
+    <header class="navbar-header fixed-top">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid px-4 px-xl-5">
+                <a class="navbar-brand d-flex align-items-center" href="index.html">
+                    <div class="brand-logo">
+                        <i class="bi bi-graph-up-arrow text-primary fs-3"></i>
+                    </div>
+                    <span class="brand-name ms-2 fw-bold">CRO Optimize</span>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <div class="navbar-nav mx-auto d-none d-xl-flex align-items-center">
+                    <a class="nav-link" href="index.html">Home</a>
+                    <a class="nav-link" href="home2.html">Home 2</a>
+                    <a class="nav-link" href="about.html">About</a>
+                    <a class="nav-link active" href="services.html">Services</a>
+                    <a class="nav-link" href="pricing.html">Pricing</a>
+                    <a class="nav-link" href="contact.html">Contact</a>
+                    <a href="dashboard.html" class="btn btn-outline-primary btn-sm ms-2">Dashboard</a>
+                    <a href="login.html" class="btn btn-outline-primary btn-sm ms-2">Login</a>
+                    <button class="btn btn-outline-secondary btn-sm ms-2" id="rtlToggle">RTL</button>
+                    <button class="theme-toggle btn btn-link text-decoration-none ms-3" id="themeToggle">
+                        <i class="bi bi-sun fs-5"></i>
+                    </button>
+                </div>
+
+                <!-- Mobile Hamburger Menu -->
+                <button class="hamburger-menu d-xl-none" id="hamburgerMenu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Mobile Side Menu -->
+        <div class="mobile-side-menu" id="mobileSideMenu">
+            <div class="side-menu-header">
+                <div class="d-flex align-items-center justify-content-between">
+                    <div class="d-flex align-items-center">
+                        <i class="bi bi-graph-up-arrow text-primary fs-3"></i>
+                        <span class="brand-name ms-2 fw-bold">CRO Optimize</span>
+                    </div>
+                    <button class="close-menu" id="closeMenu">
+                        <i class="bi bi-x-lg fs-4"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="side-menu-body">
+                <a href="index.html" class="side-menu-link">Home</a>
+                <a href="home2.html" class="side-menu-link">Home 2</a>
+                <a href="about.html" class="side-menu-link">About</a>
+                <a href="services.html" class="side-menu-link active">Services</a>
+                <a href="pricing.html" class="side-menu-link">Pricing</a>
+                <a href="contact.html" class="side-menu-link">Contact</a>
+                <a href="dashboard.html" class="side-menu-link">Dashboard</a>
+                <div class="side-menu-divider"></div>
+                <button class="rtl-toggle-mobile btn btn-outline-secondary w-100 mb-2" id="rtlToggleMobile">
+                    <i class="bi bi-text-left-right me-2"></i> Toggle RTL
+                </button>
+                <button class="theme-toggle-mobile btn btn-outline-primary w-100 mb-3" id="themeToggleMobile">
+                    <i class="bi bi-sun me-2"></i> Toggle Theme
+                </button>
+                <a href="login.html" class="btn btn-outline-secondary w-100 mb-2">Login</a>
+                <a href="signup.html" class="btn btn-primary w-100 text-white">Sign Up</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Service 1: Audit & Discovery - Layout Type: Modern Split Hero -->
+    <section class="service-showcase py-5 min-vh-100 d-flex align-items-center">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <div class="service-image-stack position-relative">
+                        <div
+                            class="main-image p-2 rounded-4 shadow-2xl glass-morphism bg-white bg-opacity-10 hero-animate">
+                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=2015&auto=format&fit=crop"
+                                alt="Audit & Discovery" class="img-fluid rounded-3">
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-lg-6 ps-lg-5">
+                    <h6 class="text-primary fw-bold text-uppercase tracking-widest mb-3">Service 01</h6>
+                    <h2 class="display-3 fw-bold mb-4">Audit & Growth Discovery</h2>
+                    <p class="lead text-muted mb-5">We go beyond simple analytics. Our audits dive into the subconscious
+                        triggers of your users, identifying friction points that standard tools miss.</p>
+                    <div class="feature-list row g-4">
+                        <div class="col-6">
+                            <i class="bi bi-eye text-primary fs-3 mb-2"></i>
+                            <h5 class="fw-bold">Eye Tracking</h5>
+                            <p class="text-muted small">Visual priority mapping</p>
+                        </div>
+                        <div class="col-6">
+                            <i class="bi bi-hdd-network text-primary fs-3 mb-2"></i>
+                            <h5 class="fw-bold">Tech Audit</h5>
+                            <p class="text-muted small">Load time & perf check</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service 2: A/B Testing - Layout Type: Full-Width Cinematic Banner -->
+    <section
+        class="service-showcase py-5 min-vh-100 d-flex align-items-center bg-dark text-white position-relative overflow-hidden">
+        <div class="banner-bg-image position-absolute top-0 start-0 w-100 h-100 opacity-25">
+            <img src="https://images.unsplash.com/photo-1551288049-bbbda536639a?q=80&w=2070&auto=format&fit=crop"
+                alt="Testing BG" class="w-100 h-100 object-fit-cover">
+        </div>
+        <div class="container position-relative z-1">
+            <div class="row justify-content-center text-center">
+                <div class="col-lg-10">
+                    <h6 class="text-info fw-bold text-uppercase tracking-widest mb-3">Service 02</h6>
+                    <h2 class="display-2 fw-bold mb-5">Scientific Experimentation</h2>
+                    <p class="lead text-white-50 mb-5 fs-3">Our proprietary Bayesian testing engine runs thousands of
+                        micro-variations simultaneously, identifying the absolute winning formula for your scale.</p>
+                    <div class="row g-4 mt-4">
+                        <div class="col-md-4">
+                            <div class="metric-block p-4 border border-white border-opacity-10 rounded-4">
+                                <span class="d-block fs-1 fw-bold text-info">99.9%</span>
+                                <span class="text-white-50 small text-uppercase">Stat Significance</span>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="metric-block p-4 border border-white border-opacity-10 rounded-4">
+                                <span class="d-block fs-1 fw-bold text-info">1.5k+</span>
+                                <span class="text-white-50 small text-uppercase">Tests Executed</span>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="metric-block p-4 border border-white border-opacity-10 rounded-4">
+                                <span class="d-block fs-1 fw-bold text-info">24/7</span>
+                                <span class="text-white-50 small text-uppercase">Live Monitoring</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service 3: UX/UI Optimization - Layout Type: Collage Mosaic -->
+    <section class="service-showcase py-5 min-vh-100 d-flex align-items-center bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 order-lg-2">
+                    <div class="collage-grid d-flex gap-3">
+                        <div class="collage-col d-flex flex-column gap-3 w-50">
+                            <div class="img-wrap rounded-4 overflow-hidden shadow-lg h-75">
+                                <img src="https://images.wallpapersden.com/image/download/high-tech-earth_bGdqZm6UmZqaraWkpJRnamtlrWZpaWU.jpg"
+                                    class="w-100 h-100 object-fit-cover">
+                            </div>
+                            <div class="img-wrap rounded-4 overflow-hidden shadow-lg h-25">
+                                <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?q=80&w=2064&auto=format&fit=crop"
+                                    class="w-100 h-100 object-fit-cover">
+                            </div>
+                        </div>
+                        <div class="collage-col d-flex flex-column gap-3 w-50 mt-5">
+                            <div class="img-wrap rounded-4 overflow-hidden shadow-lg h-50">
+                                <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?q=80&w=2070&auto=format&fit=crop"
+                                    class="w-100 h-100 object-fit-cover">
+                            </div>
+                            <div class="img-wrap rounded-4 overflow-hidden shadow-lg h-50">
+                                <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?q=80&w=2070&auto=format&fit=crop"
+                                    class="w-100 h-100 object-fit-cover">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 order-lg-1 pe-lg-5">
+                    <h6 class="text-success fw-bold text-uppercase tracking-widest mb-3">Service 03</h6>
+                    <h2 class="display-3 fw-bold mb-4">High-Conversion UX/UI</h2>
+                    <p class="lead text-muted mb-5">We don't just make it look good; we make it convert. Our design
+                        systems are architected around cognitive load theory and behavioral economics.</p>
+                    <a href="contact.html" class="btn btn-success btn-lg px-5 py-3 text-white rounded-pill">View Design
+                        Method</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service 4: Tech Implementation - Layout Type: Floating Icons & Code Layer -->
+    <section class="service-showcase py-5 min-vh-100 d-flex align-items-center">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="service-image-wrapper p-2 rounded-4 shadow-xl glass-morphism bg-white bg-opacity-10">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=2070&auto=format&fit=crop"
+                            alt="Technical Engineering" class="img-fluid rounded-3 w-100 shadow-lg">
+                    </div>
+                </div>
+                <div class="col-lg-6 ps-lg-5">
+                    <h6 class="text-warning fw-bold text-uppercase tracking-widest mb-3">Service 04</h6>
+                    <h2 class="display-3 fw-bold mb-4">Technical Engineering</h2>
+                    <p class="lead text-muted mb-5">Our full-stack implementation team ensures that winning variations
+                        are deployed with zero latency and perfect cross-browser compatibility.</p>
+                    <div class="d-flex align-items-center mb-3">
+                        <div class="icon-box me-3 p-2 rounded-3 bg-warning-subtle text-warning">
+                            <i class="bi bi-lightning fs-4"></i>
+                        </div>
+                        <h5 class="fw-bold mb-0">Ultra-Fast Deployment</h5>
+                    </div>
+                    <div class="d-flex align-items-center">
+                        <div class="icon-box me-3 p-2 rounded-3 bg-info-subtle text-info">
+                            <i class="bi bi-braces fs-4"></i>
+                        </div>
+                        <h5 class="fw-bold mb-0">Clean-Code Integration</h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section py-5 bg-primary text-white">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h2 class="display-5 fw-bold mb-3">Ready to Optimize Your Conversions?</h2>
+                    <p class="lead mb-0">Let's discuss which services will deliver the best results for your business
+                        goals.</p>
+                </div>
+                <div class="col-lg-4 text-lg-end">
+                    <a href="contact.html" class="btn btn-light btn-lg px-5 py-3">Get Started Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Premium Footer -->
+    <footer class="footer py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="footer-brand">
+                        <a class="navbar-brand d-flex align-items-center mb-3" href="index.html">
+                            <div class="brand-logo">
+                                <i class="bi bi-graph-up-arrow text-primary fs-3"></i>
+                            </div>
+                            <span class="brand-name ms-2 fw-bold">CRO Optimize</span>
+                        </a>
+                        <p class="text-muted">Premium conversion rate optimization services backed by data-driven
+                            insights and enterprise-level expertise.</p>
+                        <div class="social-links">
+                            <a href="#" class="social-link"><i class="bi bi-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="bi bi-linkedin"></i></a>
+                            <a href="#" class="social-link"><i class="bi bi-github"></i></a>
+                            <a href="#" class="social-link"><i class="bi bi-dribbble"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-2">
+                    <h6 class="fw-bold mb-3">Quick Links</h6>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="case-studies.html">Case Studies</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2">
+                    <h6 class="fw-bold mb-3">Dashboard</h6>
+                    <ul class="footer-links">
+                        <li><a href="dashboard.html">Overview</a></li>
+                        <li><a href="analytics.html">Analytics</a></li>
+                        <li><a href="ab-testing.html">A/B Testing</a></li>
+                        <li><a href="variant-results.html">Results</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2">
+                    <h6 class="fw-bold mb-3">Resources</h6>
+                    <ul class="footer-links">
+                        <li><a href="implementation-library.html">Code Library</a></li>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">Support</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2">
+                    <h6 class="fw-bold mb-3">Account</h6>
+                    <ul class="footer-links">
+                        <li><a href="login.html">Login</a></li>
+                        <li><a href="signup.html">Sign Up</a></li>
+                        <li><a href="#">Settings</a></li>
+                        <li><a href="#">Billing</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom mt-5 pt-4 border-top">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <p class="text-muted mb-0">© 2024 CRO Optimize. All rights reserved.</p>
+                    </div>
+                    <div class="col-md-6 text-md-end">
+                        <div class="footer-bottom-links">
+                            <a href="#">Privacy Policy</a>
+                            <a href="#">Terms of Service</a>
+                            <a href="#">Cookie Policy</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

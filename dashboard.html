@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - CRO Optimize</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link href="assets/css/style.css" rel="stylesheet">
+    <link href="assets/css/dashboard.css" rel="stylesheet">
+</head>
+
+<body class="dashboard-body">
+
+    <!-- Sidebar -->
+    <aside class="dashboard-sidebar">
+        <div class="sidebar-brand">
+            <a href="index.html" class="d-flex align-items-center text-decoration-none">
+                <i class="bi bi-intersect fs-3 text-primary me-2"></i>
+                <span class="brand-text fw-bold">CRO OPTIMIZE</span>
+            </a>
+        </div>
+
+        <nav class="sidebar-menu">
+            <div class="menu-label">Analytics Dashboard</div>
+            <a href="#" class="menu-item active" data-panel="overview">
+                <i class="bi bi-grid-1x2-fill"></i> <span>Overview</span>
+            </a>
+            <a href="#" class="menu-item" data-panel="realtime">
+                <i class="bi bi-bar-chart-fill"></i> <span>Real-time Data</span>
+            </a>
+            <a href="#" class="menu-item" data-panel="userflows">
+                <i class="bi bi-bezier2"></i> <span>User Flows</span>
+            </a>
+
+            <div class="menu-label mt-4">Experimentation</div>
+            <a href="#" class="menu-item" data-panel="abtests">
+                <i class="bi bi-flask-fill"></i> <span>A/B Tests</span>
+            </a>
+            <a href="#" class="menu-item" data-panel="variants">
+                <i class="bi bi-lightning-charge-fill"></i> <span>Variant Control</span>
+            </a>
+
+            <div class="menu-label mt-4">Account</div>
+            <a href="#" class="menu-item" data-panel="settings">
+                <i class="bi bi-gear-wide-connected"></i> <span>Settings</span>
+            </a>
+        </nav>
+
+        <div class="sidebar-footer mt-auto">
+            <a href="index.html" class="menu-item logout">
+                <i class="bi bi-box-arrow-left"></i> <span>Logout</span>
+            </a>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="dashboard-content">
+        <!-- Top Navigation -->
+        <header class="dashboard-top-nav">
+            <div class="d-flex align-items-center justify-content-between w-100">
+                <div class="d-flex align-items-center gap-3">
+                    <button class="btn btn-icon d-lg-none" id="sidebarToggle"><i class="bi bi-list fs-4"></i></button>
+                    <div class="search-bar d-none d-md-block">
+                        <div class="input-group">
+                            <span class="input-group-text border-0 bg-transparent text-muted"><i
+                                    class="bi bi-search"></i></span>
+                            <input type="text" class="form-control border-0 bg-transparent"
+                                placeholder="Search experiments...">
+                        </div>
+                    </div>
+                </div>
+                <div class="nav-actions d-flex align-items-center gap-3">
+                    <button class="btn btn-icon ripple"><i class="bi bi-bell"></i></button>
+                    <div class="profile-chip d-flex align-items-center gap-2">
+                        <img src="https://images.unsplash.com/photo-1599566150163-29194dcaad36?q=80&w=100&auto=format&fit=crop"
+                            class="avatar">
+                        <div class="profile-info d-none d-lg-block">
+                            <span class="d-block fw-bold small">Alex Rivera</span>
+                            <span class="d-block text-muted tiny">Senior Strategist</span>
+                        </div>
+                    </div>
+                    <button class="theme-toggle ms-2" id="dashboardThemeToggle"><i
+                            class="bi bi-moon-stars"></i></button>
+                </div>
+            </div>
+        </header>
+
+        <div class="container-fluid p-4">
+
+            <!-- ===================== PANEL: Overview ===================== -->
+            <div class="dash-panel" id="panel-overview">
+                <div class="row align-items-center mb-5">
+                    <div class="col-lg-6">
+                        <h2 class="fw-bold mb-1">Performance Overview</h2>
+                        <p class="text-muted">Analyzing conversion trends for <span class="text-primary fw-600">Global
+                                SaaS Portal</span></p>
+                    </div>
+                    <div class="col-lg-6 text-lg-end">
+                        <div
+                            class="date-selector d-inline-flex align-items-center gap-2 bg-white p-2 rounded-pill shadow-sm border">
+                            <i class="bi bi-calendar3 ms-2 text-primary"></i>
+                            <select class="form-select border-0 bg-transparent py-0 pe-4 shadow-none fw-bold small">
+                                <option>Last 30 Days</option>
+                                <option>Last 90 Days</option>
+                                <option>Year to Date</option>
+                            </select>
+                        </div>
+                        <button class="btn btn-primary rounded-pill px-4 ms-3 shadow-premium"><i
+                                class="bi bi-plus-lg me-2"></i>New Test</button>
+                    </div>
+                </div>
+                <div class="row g-4 mb-5">
+                    <div class="col-lg-3 col-md-6">
+                        <div class="stat-glass-card">
+                            <div class="stat-icon bg-blue-soft"><i class="bi bi-bullseye"></i></div>
+                            <div class="stat-data">
+                                <span class="label">Conversion Rate</span>
+                                <h3 class="value">24.8%</h3>
+                                <span class="trend positive"><i class="bi bi-arrow-up"></i> 12.5%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="stat-glass-card">
+                            <div class="stat-icon bg-green-soft"><i class="bi bi-lightning"></i></div>
+                            <div class="stat-data">
+                                <span class="label">Avg. Uplift</span>
+                                <h3 class="value">347%</h3>
+                                <span class="trend positive"><i class="bi bi-arrow-up"></i> 92%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="stat-glass-card">
+                            <div class="stat-icon bg-purple-soft"><i class="bi bi-eye"></i></div>
+                            <div class="stat-data">
+                                <span class="label">Active Tests</span>
+                                <h3 class="value">18</h3>
+                                <span class="trend neutral">0% change</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="stat-glass-card">
+                            <div class="stat-icon bg-orange-soft"><i class="bi bi-cash-stack"></i></div>
+                            <div class="stat-data">
+                                <span class="label">Revenue Lift</span>
+                                <h3 class="value">$124.5k</h3>
+                                <span class="trend positive"><i class="bi bi-arrow-up"></i> 8.3%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row g-4">
+                    <div class="col-xl-8">
+                        <div class="dashboard-widget">
+                            <div class="widget-header">
+                                <h5 class="fw-bold m-0 text-title">Conversion Trend</h5>
+                                <div class="widget-actions">
+                                    <button class="btn btn-tiny ripple"><i class="bi bi-download"></i></button>
+                                    <button class="btn btn-tiny ripple"><i
+                                            class="bi bi-three-dots-vertical"></i></button>
+                                </div>
+                            </div>
+                            <div class="widget-body">
+                                <div class="mock-chart-container">
+                                    <svg viewBox="0 0 1000 300" class="graph-svg">
+                                        <defs>
+                                            <linearGradient id="blueGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                                                <stop offset="0%" style="stop-color:#2563EB;stop-opacity:0.2" />
+                                                <stop offset="100%" style="stop-color:#2563EB;stop-opacity:0" />
+                                            </linearGradient>
+                                        </defs>
+                                        <path
+                                            d="M0,250 Q100,200 200,220 T400,150 T600,100 T800,120 T1000,50 L1000,300 L0,300 Z"
+                                            fill="url(#blueGradient)" />
+                                        <path d="M0,250 Q100,200 200,220 T400,150 T600,100 T800,120 T1000,50"
+                                            fill="none" stroke="#2563EB" stroke-width="3" stroke-linecap="round" />
+                                        <g class="graph-points">
+                                            <circle cx="200" cy="220" r="4" fill="#2563EB" />
+                                            <circle cx="400" cy="150" r="4" fill="#2563EB" />
+                                            <circle cx="600" cy="100" r="4" fill="#2563EB" />
+                                            <circle cx="800" cy="120" r="4" fill="#2563EB" />
+                                            <circle cx="1000" cy="50" r="4" fill="#2563EB" />
+                                        </g>
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-4">
+                        <div class="dashboard-widget h-100">
+                            <div class="widget-header">
+                                <h5 class="fw-bold m-0 text-title">Top Performance</h5>
+                            </div>
+                            <div class="widget-body">
+                                <ul class="performance-list list-unstyled m-0">
+                                    <li class="p-item">
+                                        <div class="p-info">
+                                            <span class="p-name fw-bold small">Hero Variation B</span>
+                                            <div class="p-bar-wrap">
+                                                <div class="p-bar bg-primary" style="width:85%"></div>
+                                            </div>
+                                        </div>
+                                        <span class="p-val text-success fw-bold">+24%</span>
+                                    </li>
+                                    <li class="p-item pt-4">
+                                        <div class="p-info">
+                                            <span class="p-name fw-bold small">Pricing Modal v2</span>
+                                            <div class="p-bar-wrap">
+                                                <div class="p-bar bg-primary" style="width:62%"></div>
+                                            </div>
+                                        </div>
+                                        <span class="p-val text-success fw-bold">+18%</span>
+                                    </li>
+                                    <li class="p-item pt-4">
+                                        <div class="p-info">
+                                            <span class="p-name fw-bold small">Checkout Trust Badges</span>
+                                            <div class="p-bar-wrap">
+                                                <div class="p-bar bg-primary" style="width:48%"></div>
+                                            </div>
+                                        </div>
+                                        <span class="p-val text-success fw-bold">+12%</span>
+                                    </li>
+                                </ul>
+                                <hr class="my-4 opacity-5">
+                                <div
+                                    class="insights-box p-3 rounded-4 bg-primary text-white bg-opacity-10 border border-primary border-opacity-20">
+                                    <h6 class="fw-bold small mb-2"><i class="bi bi-stars me-2"></i>AI Insight</h6>
+                                    <p class="tiny m-0 opacity-75">Variant B is outperforming on desktop by 42%. We
+                                        recommend scaling traffic to 75% for this variant.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===================== PANEL: Real-time Data ===================== -->
+            <div class="dash-panel d-none" id="panel-realtime">
+                <div class="mb-5">
+                    <h2 class="fw-bold mb-1">Real-time Data</h2>
+                    <p class="text-muted">Live visitor activity and conversion events — updated every 5 seconds.</p>
+                </div>
+                <div class="row g-4 mb-5">
+                    <div class="col-md-3">
+                        <div class="stat-glass-card">
+                            <div class="stat-icon bg-green-soft"><i class="bi bi-person-fill-check"></i></div>
+                            <div class="stat-data">
+                                <span class="label">Live Visitors</span>
+                                <h3 class="value" id="liveVisitors">1,284</h3>
+                                <span class="trend positive"><i class="bi bi-circle-fill text-success"
+                                        style="font-size:8px"></i> Live</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="stat-glass-card">
+                            <div class="stat-icon bg-blue-soft"><i class="bi bi-cursor-fill"></i></div>
+                            <div class="stat-data">
+                                <span class="label">Page Views / Min</span>
+                                <h3 class="value">342</h3>
+                                <span class="trend positive"><i class="bi bi-arrow-up"></i> 7.2%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="stat-glass-card">
+                            <div class="stat-icon bg-orange-soft"><i class="bi bi-cart-check"></i></div>
+                            <div class="stat-data">
+                                <span class="label">Conversions Today</span>
+                                <h3 class="value">89</h3>
+                                <span class="trend positive"><i class="bi bi-arrow-up"></i> 14.1%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="stat-glass-card">
+                            <div class="stat-icon bg-purple-soft"><i class="bi bi-door-open-fill"></i></div>
+                            <div class="stat-data">
+                                <span class="label">Bounce Rate</span>
+                                <h3 class="value">31.4%</h3>
+                                <span class="trend positive"><i class="bi bi-arrow-down"></i> 3.8%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-8">
+                        <div class="dashboard-widget">
+                            <div class="widget-header">
+                                <h5 class="fw-bold m-0 text-title">Live Event Stream</h5>
+                                <span class="badge bg-success-subtle text-success rounded-pill px-3"><i
+                                        class="bi bi-circle-fill me-1" style="font-size:8px"></i>Live</span>
+                            </div>
+                            <div class="widget-body" style="max-height:320px;overflow-y:auto;">
+                                <ul class="list-unstyled m-0" id="eventStream">
+                                    <li class="d-flex align-items-center gap-3 py-2 border-bottom"><span
+                                            class="badge bg-primary-subtle text-primary">Click</span> <span
+                                            class="small">User <strong>#4821</strong> clicked <em>CTA Hero Button</em>
+                                            on <strong>/pricing</strong></span> <span
+                                            class="ms-auto text-muted tiny">just now</span></li>
+                                    <li class="d-flex align-items-center gap-3 py-2 border-bottom"><span
+                                            class="badge bg-success-subtle text-success">Convert</span> <span
+                                            class="small">User <strong>#4820</strong> completed checkout — $299
+                                            plan</span> <span class="ms-auto text-muted tiny">12s ago</span></li>
+                                    <li class="d-flex align-items-center gap-3 py-2 border-bottom"><span
+                                            class="badge bg-warning-subtle text-warning">Scroll</span> <span
+                                            class="small">User <strong>#4819</strong> reached 80% scroll depth on
+                                            <strong>/home</strong></span> <span class="ms-auto text-muted tiny">28s
+                                            ago</span></li>
+                                    <li class="d-flex align-items-center gap-3 py-2 border-bottom"><span
+                                            class="badge bg-danger-subtle text-danger">Exit</span> <span
+                                            class="small">User <strong>#4818</strong> exited on
+                                            <strong>/pricing</strong> (time on page: 14s)</span> <span
+                                            class="ms-auto text-muted tiny">45s ago</span></li>
+                                    <li class="d-flex align-items-center gap-3 py-2 border-bottom"><span
+                                            class="badge bg-primary-subtle text-primary">Click</span> <span
+                                            class="small">User <strong>#4817</strong> clicked <em>Signup Button</em> on
+                                            <strong>/home</strong></span> <span class="ms-auto text-muted tiny">1m
+                                            ago</span></li>
+                                    <li class="d-flex align-items-center gap-3 py-2 border-bottom"><span
+                                            class="badge bg-success-subtle text-success">Convert</span> <span
+                                            class="small">User <strong>#4816</strong> completed signup — Free
+                                            Trial</span> <span class="ms-auto text-muted tiny">1m 20s ago</span></li>
+                                    <li class="d-flex align-items-center gap-3 py-2"><span
+                                            class="badge bg-warning-subtle text-warning">Form</span> <span
+                                            class="small">User <strong>#4815</strong> submitted contact form on
+                                            <strong>/contact</strong></span> <span class="ms-auto text-muted tiny">2m
+                                            ago</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="dashboard-widget h-100">
+                            <div class="widget-header">
+                                <h5 class="fw-bold m-0 text-title">Top Pages Now</h5>
+                            </div>
+                            <div class="widget-body">
+                                <ul class="list-unstyled m-0">
+                                    <li class="d-flex justify-content-between align-items-center py-2 border-bottom">
+                                        <span class="small fw-bold">/pricing</span><span
+                                            class="badge bg-primary-subtle text-primary">412 visitors</span></li>
+                                    <li class="d-flex justify-content-between align-items-center py-2 border-bottom">
+                                        <span class="small fw-bold">/home</span><span
+                                            class="badge bg-primary-subtle text-primary">389 visitors</span></li>
+                                    <li class="d-flex justify-content-between align-items-center py-2 border-bottom">
+                                        <span class="small fw-bold">/services</span><span
+                                            class="badge bg-primary-subtle text-primary">218 visitors</span></li>
+                                    <li class="d-flex justify-content-between align-items-center py-2 border-bottom">
+                                        <span class="small fw-bold">/about</span><span
+                                            class="badge bg-primary-subtle text-primary">156 visitors</span></li>
+                                    <li class="d-flex justify-content-between align-items-center py-2"><span
+                                            class="small fw-bold">/contact</span><span
+                                            class="badge bg-primary-subtle text-primary">109 visitors</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===================== PANEL: User Flows ===================== -->
+            <div class="dash-panel d-none" id="panel-userflows">
+                <div class="mb-5">
+                    <h2 class="fw-bold mb-1">User Flows</h2>
+                    <p class="text-muted">Visualize how users navigate through your conversion funnel.</p>
+                </div>
+                <div class="row g-4 mb-4">
+                    <div class="col-md-4">
+                        <div class="stat-glass-card">
+                            <div class="stat-icon bg-blue-soft"><i class="bi bi-funnel-fill"></i></div>
+                            <div class="stat-data"><span class="label">Avg. Steps to Convert</span>
+                                <h3 class="value">3.4</h3><span class="trend positive"><i class="bi bi-arrow-down"></i>
+                                    0.6 steps</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="stat-glass-card">
+                            <div class="stat-icon bg-purple-soft"><i class="bi bi-arrow-left-right"></i></div>
+                            <div class="stat-data"><span class="label">Drop-off Rate</span>
+                                <h3 class="value">42.1%</h3><span class="trend positive"><i
+                                        class="bi bi-arrow-down"></i> 5.3%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="stat-glass-card">
+                            <div class="stat-icon bg-green-soft"><i class="bi bi-people-fill"></i></div>
+                            <div class="stat-data"><span class="label">Sessions Analyzed</span>
+                                <h3 class="value">28,410</h3><span class="trend positive"><i class="bi bi-arrow-up"></i>
+                                    11%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="dashboard-widget">
+                    <div class="widget-header">
+                        <h5 class="fw-bold m-0 text-title">Conversion Funnel Breakdown</h5>
+                        <button class="btn btn-primary btn-sm rounded-pill px-3"><i
+                                class="bi bi-download me-1"></i>Export</button>
+                    </div>
+                    <div class="widget-body">
+                        <div class="funnel-steps">
+                            <div class="funnel-step-row mb-4">
+                                <div class="d-flex justify-content-between mb-1"><span class="fw-bold small">1. Landing
+                                        Page Visit</span><span class="small text-muted">28,410 users</span></div>
+                                <div class="progress" style="height:22px;border-radius:8px;">
+                                    <div class="progress-bar bg-primary" style="width:100%">100%</div>
+                                </div>
+                            </div>
+                            <div class="funnel-step-row mb-4">
+                                <div class="d-flex justify-content-between mb-1"><span class="fw-bold small">2. Viewed
+                                        Pricing Page</span><span class="small text-muted">18,902 users</span></div>
+                                <div class="progress" style="height:22px;border-radius:8px;">
+                                    <div class="progress-bar bg-primary bg-opacity-85" style="width:66.5%">66.5%</div>
+                                </div>
+                            </div>
+                            <div class="funnel-step-row mb-4">
+                                <div class="d-flex justify-content-between mb-1"><span class="fw-bold small">3. Clicked
+                                        CTA / Sign Up</span><span class="small text-muted">9,041 users</span></div>
+                                <div class="progress" style="height:22px;border-radius:8px;">
+                                    <div class="progress-bar bg-info" style="width:31.8%">31.8%</div>
+                                </div>
+                            </div>
+                            <div class="funnel-step-row mb-4">
+                                <div class="d-flex justify-content-between mb-1"><span class="fw-bold small">4.
+                                        Completed Registration</span><span class="small text-muted">4,218 users</span>
+                                </div>
+                                <div class="progress" style="height:22px;border-radius:8px;">
+                                    <div class="progress-bar bg-warning" style="width:14.8%">14.8%</div>
+                                </div>
+                            </div>
+                            <div class="funnel-step-row">
+                                <div class="d-flex justify-content-between mb-1"><span class="fw-bold small">5.
+                                        Converted (Paid Plan)</span><span class="small text-muted">1,204 users</span>
+                                </div>
+                                <div class="progress" style="height:22px;border-radius:8px;">
+                                    <div class="progress-bar bg-success" style="width:4.2%">4.2%</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===================== PANEL: A/B Tests ===================== -->
+            <div class="dash-panel d-none" id="panel-abtests">
+                <div class="d-flex justify-content-between align-items-center mb-5">
+                    <div>
+                        <h2 class="fw-bold mb-1">A/B Tests</h2>
+                        <p class="text-muted">Manage and monitor your active experiments.</p>
+                    </div>
+                    <button class="btn btn-primary rounded-pill px-4 shadow-premium"><i
+                            class="bi bi-plus-lg me-2"></i>New Test</button>
+                </div>
+                <div class="row g-4 mb-5">
+                    <div class="col-md-3">
+                        <div class="stat-glass-card">
+                            <div class="stat-icon bg-blue-soft"><i class="bi bi-flask"></i></div>
+                            <div class="stat-data"><span class="label">Active Tests</span>
+                                <h3 class="value">18</h3><span class="trend positive">Running</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="stat-glass-card">
+                            <div class="stat-icon bg-green-soft"><i class="bi bi-check-circle-fill"></i></div>
+                            <div class="stat-data"><span class="label">Completed</span>
+                                <h3 class="value">54</h3><span class="trend positive"><i class="bi bi-arrow-up"></i> 8
+                                    this month</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="stat-glass-card">
+                            <div class="stat-icon bg-orange-soft"><i class="bi bi-trophy-fill"></i></div>
+                            <div class="stat-data"><span class="label">Win Rate</span>
+                                <h3 class="value">68%</h3><span class="trend positive">Above benchmark</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <div class="stat-glass-card">
+                            <div class="stat-icon bg-purple-soft"><i class="bi bi-people"></i></div>
+                            <div class="stat-data"><span class="label">Participants</span>
+                                <h3 class="value">214k</h3><span class="trend positive"><i class="bi bi-arrow-up"></i>
+                                    22%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="dashboard-widget">
+                    <div class="widget-header">
+                        <h5 class="fw-bold m-0 text-title">Active Experiments</h5>
+                    </div>
+                    <div class="widget-body p-0">
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle mb-0">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th class="ps-4 py-3">Test Name</th>
+                                        <th>Variant</th>
+                                        <th>Traffic Split</th>
+                                        <th>Conversion Rate</th>
+                                        <th>Uplift</th>
+                                        <th>Status</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="ps-4 fw-bold">Hero CTA Variant</td>
+                                        <td><span class="badge bg-primary-subtle text-primary">B</span></td>
+                                        <td>50 / 50</td>
+                                        <td>24.8%</td>
+                                        <td class="text-success fw-bold">+12.5%</td>
+                                        <td><span
+                                                class="badge bg-success-subtle text-success rounded-pill px-3">Running</span>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="ps-4 fw-bold">Pricing Page Layout</td>
+                                        <td><span class="badge bg-warning-subtle text-warning">C</span></td>
+                                        <td>33 / 33 / 33</td>
+                                        <td>18.2%</td>
+                                        <td class="text-success fw-bold">+7.1%</td>
+                                        <td><span
+                                                class="badge bg-success-subtle text-success rounded-pill px-3">Running</span>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="ps-4 fw-bold">Checkout Trust Badges</td>
+                                        <td><span class="badge bg-primary-subtle text-primary">B</span></td>
+                                        <td>50 / 50</td>
+                                        <td>31.4%</td>
+                                        <td class="text-success fw-bold">+19.3%</td>
+                                        <td><span
+                                                class="badge bg-success-subtle text-success rounded-pill px-3">Running</span>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="ps-4 fw-bold">Email Subject Lines</td>
+                                        <td><span class="badge bg-secondary-subtle text-secondary">A/B</span></td>
+                                        <td>50 / 50</td>
+                                        <td>14.7%</td>
+                                        <td class="text-muted">+2.1%</td>
+                                        <td><span
+                                                class="badge bg-warning-subtle text-warning rounded-pill px-3">Paused</span>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="ps-4 fw-bold">Onboarding Flow</td>
+                                        <td><span class="badge bg-primary-subtle text-primary">B</span></td>
+                                        <td>50 / 50</td>
+                                        <td>9.3%</td>
+                                        <td class="text-danger fw-bold">-1.2%</td>
+                                        <td><span
+                                                class="badge bg-danger-subtle text-danger rounded-pill px-3">Stopped</span>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===================== PANEL: Variant Control ===================== -->
+            <div class="dash-panel d-none" id="panel-variants">
+                <div class="mb-5">
+                    <h2 class="fw-bold mb-1">Variant Control</h2>
+                    <p class="text-muted">Manage traffic splits, winners, and variant deployments.</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-6">
+                        <div class="dashboard-widget mb-4">
+                            <div class="widget-header">
+                                <h5 class="fw-bold m-0 text-title">Hero CTA — Traffic Allocation</h5>
+                                <button class="btn btn-sm btn-outline-primary rounded-pill px-3">Adjust</button>
+                            </div>
+                            <div class="widget-body">
+                                <div class="mb-3">
+                                    <div class="d-flex justify-content-between mb-1"><span class="small fw-bold">Control
+                                            (A)</span><span class="small text-muted">50%</span></div>
+                                    <div class="progress" style="height:18px;border-radius:8px;">
+                                        <div class="progress-bar bg-secondary" style="width:50%"></div>
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <div class="d-flex justify-content-between mb-1"><span class="small fw-bold">Variant
+                                            B</span><span class="small text-success">50% — <strong>+12.5%
+                                                uplift</strong></span></div>
+                                    <div class="progress" style="height:18px;border-radius:8px;">
+                                        <div class="progress-bar bg-success" style="width:50%"></div>
+                                    </div>
+                                </div>
+                                <div class="d-flex gap-2 mt-4">
+                                    <button class="btn btn-success btn-sm rounded-pill px-3"><i
+                                            class="bi bi-trophy me-1"></i>Declare Winner</button>
+                                    <button class="btn btn-outline-danger btn-sm rounded-pill px-3">Stop Test</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="dashboard-widget">
+                            <div class="widget-header">
+                                <h5 class="fw-bold m-0 text-title">Checkout Trust Badges</h5>
+                                <button class="btn btn-sm btn-outline-primary rounded-pill px-3">Adjust</button>
+                            </div>
+                            <div class="widget-body">
+                                <div class="mb-3">
+                                    <div class="d-flex justify-content-between mb-1"><span class="small fw-bold">Control
+                                            (A)</span><span class="small text-muted">25%</span></div>
+                                    <div class="progress" style="height:18px;border-radius:8px;">
+                                        <div class="progress-bar bg-secondary" style="width:25%"></div>
+                                    </div>
+                                </div>
+                                <div>
+                                    <div class="d-flex justify-content-between mb-1"><span class="small fw-bold">Variant
+                                            B — Winner</span><span class="small text-success">75% — <strong>+19.3%
+                                                uplift</strong></span></div>
+                                    <div class="progress" style="height:18px;border-radius:8px;">
+                                        <div class="progress-bar bg-success" style="width:75%"></div>
+                                    </div>
+                                </div>
+                                <div class="d-flex gap-2 mt-4">
+                                    <button class="btn btn-primary btn-sm rounded-pill px-3"><i
+                                            class="bi bi-rocket me-1"></i>Deploy to 100%</button>
+                                    <button class="btn btn-outline-secondary btn-sm rounded-pill px-3">Revert</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="dashboard-widget h-100">
+                            <div class="widget-header">
+                                <h5 class="fw-bold m-0 text-title">Variant Performance Log</h5>
+                            </div>
+                            <div class="widget-body">
+                                <ul class="list-unstyled m-0">
+                                    <li class="d-flex align-items-start gap-3 pb-3 border-bottom mb-3">
+                                        <div class="stat-icon bg-green-soft flex-shrink-0"
+                                            style="width:36px;height:36px;font-size:1rem;border-radius:0.5rem;"><i
+                                                class="bi bi-trophy-fill"></i></div>
+                                        <div>
+                                            <p class="fw-bold small mb-0">Hero Variation B declared winner</p>
+                                            <p class="tiny text-muted mb-0">+12.5% conversion uplift · Deployed to 100%
+                                            </p>
+                                            <p class="tiny text-muted">2 days ago</p>
+                                        </div>
+                                    </li>
+                                    <li class="d-flex align-items-start gap-3 pb-3 border-bottom mb-3">
+                                        <div class="stat-icon bg-blue-soft flex-shrink-0"
+                                            style="width:36px;height:36px;font-size:1rem;border-radius:0.5rem;"><i
+                                                class="bi bi-arrow-left-right"></i></div>
+                                        <div>
+                                            <p class="fw-bold small mb-0">Pricing Layout — traffic shifted to 75%
+                                                Variant C</p>
+                                            <p class="tiny text-muted mb-0">Confidence level: 94.2%</p>
+                                            <p class="tiny text-muted">5 days ago</p>
+                                        </div>
+                                    </li>
+                                    <li class="d-flex align-items-start gap-3 pb-3 border-bottom mb-3">
+                                        <div class="stat-icon bg-orange-soft flex-shrink-0"
+                                            style="width:36px;height:36px;font-size:1rem;border-radius:0.5rem;"><i
+                                                class="bi bi-pause-fill"></i></div>
+                                        <div>
+                                            <p class="fw-bold small mb-0">Email Subject Test paused — low significance
+                                            </p>
+                                            <p class="tiny text-muted mb-0">Requires 2,800 more sessions</p>
+                                            <p class="tiny text-muted">1 week ago</p>
+                                        </div>
+                                    </li>
+                                    <li class="d-flex align-items-start gap-3">
+                                        <div class="stat-icon bg-purple-soft flex-shrink-0"
+                                            style="width:36px;height:36px;font-size:1rem;border-radius:0.5rem;"><i
+                                                class="bi bi-x-circle-fill"></i></div>
+                                        <div>
+                                            <p class="fw-bold small mb-0">Onboarding Flow Variant B stopped</p>
+                                            <p class="tiny text-muted mb-0">Negative uplift: -1.2%</p>
+                                            <p class="tiny text-muted">2 weeks ago</p>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===================== PANEL: Settings ===================== -->
+            <div class="dash-panel d-none" id="panel-settings">
+                <div class="mb-5">
+                    <h2 class="fw-bold mb-1">Account Settings</h2>
+                    <p class="text-muted">Manage your profile, notifications, and workspace preferences.</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-4">
+                        <div class="dashboard-widget">
+                            <div class="widget-header">
+                                <h5 class="fw-bold m-0 text-title">Profile</h5>
+                            </div>
+                            <div class="widget-body text-center">
+                                <img src="https://images.unsplash.com/photo-1599566150163-29194dcaad36?q=80&w=200&auto=format&fit=crop"
+                                    class="rounded-circle mb-3"
+                                    style="width:80px;height:80px;object-fit:cover;border:3px solid #2563EB;">
+                                <h5 class="fw-bold mb-0">Alex Rivera</h5>
+                                <p class="text-muted small mb-3">Senior Strategist · CRO Optimize</p>
+                                <p class="small text-muted"><i
+                                        class="bi bi-envelope me-2"></i>alex.rivera@crooptimize.com</p>
+                                <button class="btn btn-primary rounded-pill px-4 btn-sm mt-2"><i
+                                        class="bi bi-pencil me-2"></i>Edit Profile</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-8">
+                        <div class="dashboard-widget mb-4">
+                            <div class="widget-header">
+                                <h5 class="fw-bold m-0 text-title">General Settings</h5>
+                            </div>
+                            <div class="widget-body">
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label class="form-label fw-bold small">First Name</label>
+                                        <input type="text" class="form-control" value="Alex">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label fw-bold small">Last Name</label>
+                                        <input type="text" class="form-control" value="Rivera">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label fw-bold small">Email Address</label>
+                                        <input type="email" class="form-control" value="alex.rivera@crooptimize.com">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label fw-bold small">Role</label>
+                                        <input type="text" class="form-control" value="Senior Strategist">
+                                    </div>
+                                    <div class="col-12 text-end">
+                                        <button class="btn btn-primary rounded-pill px-4">Save Changes</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="dashboard-widget">
+                            <div class="widget-header">
+                                <h5 class="fw-bold m-0 text-title">Notifications</h5>
+                            </div>
+                            <div class="widget-body">
+                                <div class="d-flex justify-content-between align-items-center py-2 border-bottom">
+                                    <div>
+                                        <p class="fw-bold small mb-0">Test Completion Alerts</p>
+                                        <p class="tiny text-muted mb-0">Get notified when an A/B test reaches
+                                            significance</p>
+                                    </div>
+                                    <div class="form-check form-switch mb-0"><input class="form-check-input"
+                                            type="checkbox" checked></div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center py-2 border-bottom">
+                                    <div>
+                                        <p class="fw-bold small mb-0">Weekly Performance Report</p>
+                                        <p class="tiny text-muted mb-0">Receive a weekly digest every Monday morning</p>
+                                    </div>
+                                    <div class="form-check form-switch mb-0"><input class="form-check-input"
+                                            type="checkbox" checked></div>
+                                </div>
+                                <div class="d-flex justify-content-between align-items-center py-2">
+                                    <div>
+                                        <p class="fw-bold small mb-0">Live Alert: Variant Drop</p>
+                                        <p class="tiny text-muted mb-0">Alert when a variant drops below baseline by 5%
+                                        </p>
+                                    </div>
+                                    <div class="form-check form-switch mb-0"><input class="form-check-input"
+                                            type="checkbox"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+
+            // ── Panel Navigation ──────────────────────────────────────────
+            const menuItems = document.querySelectorAll('.menu-item[data-panel]');
+            const panels = document.querySelectorAll('.dash-panel');
+
+            function showPanel(panelId) {
+                panels.forEach(p => p.classList.add('d-none'));
+                document.getElementById('panel-' + panelId)?.classList.remove('d-none');
+                menuItems.forEach(i => i.classList.remove('active'));
+                document.querySelector('[data-panel="' + panelId + '"]')?.classList.add('active');
+            }
+
+            menuItems.forEach(item => {
+                item.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    showPanel(this.dataset.panel);
+                    if (window.innerWidth < 992) document.body.classList.remove('sidebar-active');
+                });
+            });
+
+            // ── Sidebar Toggle (mobile) ───────────────────────────────────
+            const sidebarToggle = document.getElementById('sidebarToggle');
+            if (sidebarToggle) {
+                sidebarToggle.addEventListener('click', () => document.body.classList.toggle('sidebar-active'));
+            }
+
+            // ── Theme Toggle ──────────────────────────────────────────────
+            const themeToggle = document.getElementById('dashboardThemeToggle');
+            if (themeToggle) {
+                themeToggle.addEventListener('click', function () {
+                    const currentTheme = document.documentElement.getAttribute('data-theme');
+                    const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+                    document.documentElement.setAttribute('data-theme', newTheme);
+                    this.querySelector('i').className = newTheme === 'dark' ? 'bi bi-sun' : 'bi bi-moon-stars';
+                });
+            }
+
+            // ── Settings: Save Changes toast ──────────────────────────────
+            document.querySelector('#panel-settings .btn-primary')?.addEventListener('click', function (e) {
+                if (this.textContent.includes('Save')) {
+                    e.preventDefault();
+                    if (typeof Utils !== 'undefined') Utils.showNotification('Settings saved successfully!', 'success');
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing - CRO Optimize</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Manrope:wght@300;400;500;600;700;800&family=Sora:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link href="assets/css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Premium Header -->
+    <header class="navbar-header fixed-top">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid px-4 px-xl-5">
+                <a class="navbar-brand d-flex align-items-center" href="index.html">
+                    <div class="brand-logo">
+                        <i class="bi bi-graph-up-arrow text-primary fs-3"></i>
+                    </div>
+                    <span class="brand-name ms-2 fw-bold">CRO Optimize</span>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <div class="navbar-nav mx-auto d-none d-xl-flex align-items-center">
+                    <a class="nav-link" href="index.html">Home</a>
+                    <a class="nav-link" href="home2.html">Home 2</a>
+                    <a class="nav-link" href="about.html">About</a>
+                    <a class="nav-link" href="services.html">Services</a>
+                    <a class="nav-link active" href="pricing.html">Pricing</a>
+                    <a class="nav-link" href="contact.html">Contact</a>
+                    <a href="dashboard.html" class="btn btn-outline-primary btn-sm ms-2">Dashboard</a>
+                    <a href="login.html" class="btn btn-outline-primary btn-sm ms-2">Login</a>
+                    <button class="btn btn-outline-secondary btn-sm ms-2" id="rtlToggle">RTL</button>
+                    <button class="theme-toggle btn btn-link text-decoration-none ms-3" id="themeToggle">
+                        <i class="bi bi-sun fs-5"></i>
+                    </button>
+                </div>
+
+                <!-- Mobile Hamburger Menu -->
+                <button class="hamburger-menu d-xl-none" id="hamburgerMenu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Mobile Side Menu -->
+        <div class="mobile-side-menu" id="mobileSideMenu">
+            <div class="side-menu-header">
+                <div class="d-flex align-items-center justify-content-between">
+                    <div class="d-flex align-items-center">
+                        <i class="bi bi-graph-up-arrow text-primary fs-3"></i>
+                        <span class="brand-name ms-2 fw-bold">CRO Optimize</span>
+                    </div>
+                    <button class="close-menu" id="closeMenu">
+                        <i class="bi bi-x-lg fs-4"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="side-menu-body">
+                <a href="index.html" class="side-menu-link">Home</a>
+                <a href="home2.html" class="side-menu-link">Home 2</a>
+                <a href="about.html" class="side-menu-link">About</a>
+                <a href="services.html" class="side-menu-link">Services</a>
+                <a href="pricing.html" class="side-menu-link active">Pricing</a>
+                <a href="contact.html" class="side-menu-link">Contact</a>
+                <a href="dashboard.html" class="side-menu-link">Dashboard</a>
+                <div class="side-menu-divider"></div>
+                <button class="rtl-toggle-mobile btn btn-outline-secondary w-100 mb-2" id="rtlToggleMobile">
+                    <i class="bi bi-text-left-right me-2"></i> Toggle RTL
+                </button>
+                <button class="theme-toggle-mobile btn btn-outline-primary w-100 mb-3" id="themeToggleMobile">
+                    <i class="bi bi-sun me-2"></i> Toggle Theme
+                </button>
+                <a href="login.html" class="btn btn-outline-secondary w-100 mb-2">Login</a>
+                <a href="signup.html" class="btn btn-primary w-100 text-white">Sign Up</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Section 1: Premium Pricing Hero - Glass Matrix -->
+    <section
+        class="pricing-hero py-5 min-vh-100 d-flex align-items-center bg-dark text-white position-relative overflow-hidden">
+        <div class="hero-bg-overlay position-absolute top-0 start-0 w-100 h-100 opacity-10">
+            <img src="https://images.unsplash.com/photo-1557426282-1a3fd225433a?q=80&w=2070&auto=format&fit=crop"
+                class="w-100 h-100 object-fit-cover">
+        </div>
+        <div class="container position-relative z-1">
+            <div class="text-center mb-5">
+                <h6 class="text-primary fw-bold text-uppercase tracking-widest mb-3">Investment Plans</h6>
+                <h1 class="display-3 fw-bold mb-4">Precision-Engineered Growth</h1>
+                <p class="lead text-white-50 mx-auto" style="max-width: 700px;">Data-backed pricing tiers designed to
+                    scale as your conversions skyrocket. No hidden fees, just pure optimization.</p>
+            </div>
+
+            <div class="row g-4 justify-content-center">
+                <div class="col-lg-4">
+                    <div
+                        class="pricing-glass-card p-5 rounded-4 glass-morphism h-100 d-flex flex-column text-center text-lg-start">
+                        <h4 class="fw-bold mb-2">Starter</h4>
+                        <div class="display-4 fw-bold mb-3">$499 <small class="fs-6 text-white-50">/mo</small></div>
+                        <ul class="list-unstyled mb-5 flex-grow-1">
+                            <li class="mb-3"><i class="bi bi-check2 text-primary me-2"></i> 10k Monthly Visitors</li>
+                            <li class="mb-3"><i class="bi bi-check2 text-primary me-2"></i> 5 Core A/B Tests</li>
+                            <li class="mb-3"><i class="bi bi-check2 text-primary me-2"></i> Basic Funnel Audit</li>
+                        </ul>
+                        <a href="#" class="btn btn-outline-light btn-lg rounded-pill">Choose Starter</a>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div
+                        class="pricing-glass-card p-5 rounded-4 glass-morphism border-primary border-3 h-100 d-flex flex-column position-relative text-center text-lg-start">
+                        <span
+                            class="badge bg-primary position-absolute top-0 end-0 m-4 py-2 px-3 rounded-pill">Recommended</span>
+                        <h4 class="fw-bold mb-2">Accelerator</h4>
+                        <div class="display-4 fw-bold mb-3 text-primary">$1,299 <small
+                                class="fs-6 text-white-50">/mo</small></div>
+                        <ul class="list-unstyled mb-5 flex-grow-1">
+                            <li class="mb-3"><i class="bi bi-check2 text-primary me-2"></i> 100k Monthly Visitors</li>
+                            <li class="mb-3"><i class="bi bi-check2 text-primary me-2"></i> 25 Active Experiments</li>
+                            <li class="mb-3"><i class="bi bi-check2 text-primary me-2"></i> Bayesian Analytics Suite
+                            </li>
+                            <li class="mb-3"><i class="bi bi-check2 text-primary me-2"></i> Full Tech Integration</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary btn-lg rounded-pill">Start Free Trial</a>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div
+                        class="pricing-glass-card p-5 rounded-4 glass-morphism h-100 d-flex flex-column text-center text-lg-start">
+                        <h4 class="fw-bold mb-2">Enterprise</h4>
+                        <div class="display-4 fw-bold mb-3">Custom</div>
+                        <ul class="list-unstyled mb-5 flex-grow-1">
+                            <li class="mb-3"><i class="bi bi-check2 text-primary me-2"></i> Unlimited Traffic</li>
+                            <li class="mb-3"><i class="bi bi-check2 text-primary me-2"></i> Dedicated Strategist</li>
+                            <li class="mb-3"><i class="bi bi-check2 text-primary me-2"></i> On-site Optimization</li>
+                        </ul>
+                        <a href="#" class="btn btn-outline-light btn-lg rounded-pill">Contact Sales</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: ROI Growth Roadmap - Cinematic Zigzag -->
+    <section class="roi-roadmap py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center mb-5">
+                <div class="col-lg-6">
+                    <div class="roadmap-image-wrap p-2 rounded-4 shadow-xl glass-morphism bg-white">
+                        <img src="https://i.pinimg.com/736x/00/08/06/0008069a050ade9ecf214d6ddd18021d.jpg"
+                            class="img-fluid rounded-3">
+                    </div>
+                </div>
+                <div class="col-lg-6 ps-lg-5 mt-5 mt-lg-0 text-center text-lg-start">
+                    <h2 class="display-4 fw-bold mb-4">The ROl Roadmap</h2>
+                    <p class="lead text-muted mb-5">We identify the highest-leverage opportunities in your funnel and
+                        systematically turn them into revenue engines. Watch your performance grow month over month.</p>
+                    <div class="step-card d-flex flex-column align-items-center flex-lg-row align-items-lg-start mb-4">
+                        <div class="step-number mb-3 me-lg-4 display-6 fw-bold text-primary">01</div>
+                        <div>
+                            <h5 class="fw-bold">Deep Data Audit</h5>
+                            <p class="text-muted small mb-0">We uncover hidden friction points using eye-tracking and
+                                heuristic analysis.</p>
+                        </div>
+                    </div>
+                    <div class="step-card d-flex flex-column align-items-center flex-lg-row align-items-lg-start">
+                        <div class="step-number mb-3 me-lg-4 display-6 fw-bold text-primary">02</div>
+                        <div>
+                            <h5 class="fw-bold">Winning Variation Scaling</h5>
+                            <p class="text-muted small mb-0">We deploy Bayesian tests to identify and scale the absolute
+                                winners.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Feature Matrix - Glass Dashboard -->
+    <section class="feature-matrix py-5 bg-dark text-white">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold mb-3">Enterprise Optimization Suite</h2>
+                <p class="text-white-50">Compare our advanced instrumentation across all tiers.</p>
+            </div>
+            <div class="matrix-table p-4 rounded-4 glass-morphism border-white border-opacity-10">
+                <div class="table-responsive">
+                    <table class="table table-dark table-borderless align-middle mb-0">
+                        <thead>
+                            <tr class="border-bottom border-white border-opacity-10">
+                                <th class="py-3">Capability</th>
+                                <th class="text-center">Starter</th>
+                                <th class="text-center">Accelerator</th>
+                                <th class="text-center">Enterprise</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="py-4">Statistical Significance Testing</td>
+                                <td class="text-center text-white-50">Standard</td>
+                                <td class="text-center text-primary">Bayesian Pro</td>
+                                <td class="text-center text-primary">Adaptive ML</td>
+                            </tr>
+                            <tr>
+                                <td class="py-4">User Session Recordings</td>
+                                <td class="text-center"><i class="bi bi-dash"></i></td>
+                                <td class="text-center text-success">Unlimited</td>
+                                <td class="text-center text-success">Unlimited + AI Tags</td>
+                            </tr>
+                            <tr>
+                                <td class="py-4">Heuristic Analysis Monthly</td>
+                                <td class="text-center">1 Site</td>
+                                <td class="text-center">5 Sites</td>
+                                <td class="text-center">Unlimited</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Advisor FAQ - Split Combo -->
+    <section class="advisor-faq py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-5 mb-5 mb-lg-0">
+                    <div class="advisor-card p-5 rounded-4 bg-primary text-white shadow-2xl h-100">
+                        <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?q=80&w=1974&auto=format&fit=crop"
+                            class="img-fluid rounded-circle mb-4 mx-auto d-block border border-4 border-white border-opacity-25"
+                            style="width: 120px; height: 120px; object-fit: cover;">
+                        <h4 class="fw-bold text-center mb-3">Strategic Advisory</h4>
+                        <p class="text-center text-white-50 mb-4">Every Accelerator and Enterprise account receives a
+                            dedicated Senior Strategist for monthly reviews.</p>
+                        <a href="contact.html" class="btn btn-light w-100 py-3 fw-bold rounded-pill">Book Advisory
+                            Session</a>
+                    </div>
+                </div>
+                <div class="col-lg-7 ps-lg-5">
+                    <h2 class="display-5 fw-bold mb-5">Pricing Insights</h2>
+                    <div class="accordion accordion-flush" id="pricingFAQ">
+                        <div class="accordion-item bg-transparent">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed bg-transparent fw-bold" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#pq1">
+                                    Can we trial the Accelerated plan?
+                                </button>
+                            </h2>
+                            <div id="pq1" class="accordion-collapse collapse" data-bs-parent="#pricingFAQ">
+                                <div class="accordion-body text-muted">
+                                    Absolutely. We offer a 14-day fully-featured trial for the Accelerator plan to
+                                    demonstrate the power of our Bayesian engine.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item bg-transparent border-top mt-3 pt-3">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed bg-transparent fw-bold" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#pq2">
+                                    How are monthly visitors counted?
+                                </button>
+                            </h2>
+                            <div id="pq2" class="accordion-collapse collapse" data-bs-parent="#pricingFAQ">
+                                <div class="accordion-body text-muted">
+                                    We count unique visitors across all domains integrated with your CRO dashboard.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item bg-transparent border-top mt-3 pt-3">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed bg-transparent fw-bold" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#pq3">
+                                    Is there a multi-site discount?
+                                </button>
+                            </h2>
+                            <div id="pq3" class="accordion-collapse collapse" data-bs-parent="#pricingFAQ">
+                                <div class="accordion-body text-muted">
+                                    Yes, for agencies or multi-brand enterprises, we provide custom bundling pricing.
+                                    Contact sales to learn more.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Premium Footer -->
+    <footer class="footer py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="footer-brand">
+                        <a class="navbar-brand d-flex align-items-center mb-3" href="index.html">
+                            <div class="brand-logo">
+                                <i class="bi bi-graph-up-arrow text-primary fs-3"></i>
+                            </div>
+                            <span class="brand-name ms-2 fw-bold">CRO Optimize</span>
+                        </a>
+                        <p class="text-muted">Premium conversion rate optimization services backed by data-driven
+                            insights and enterprise-level expertise.</p>
+                        <div class="social-links">
+                            <a href="#" class="social-link"><i class="bi bi-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="bi bi-linkedin"></i></a>
+                            <a href="#" class="social-link"><i class="bi bi-github"></i></a>
+                            <a href="#" class="social-link"><i class="bi bi-dribbble"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-2">
+                    <h6 class="fw-bold mb-3">Quick Links</h6>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="case-studies.html">Case Studies</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2">
+                    <h6 class="fw-bold mb-3">Dashboard</h6>
+                    <ul class="footer-links">
+                        <li><a href="dashboard.html">Overview</a></li>
+                        <li><a href="analytics.html">Analytics</a></li>
+                        <li><a href="ab-testing.html">A/B Testing</a></li>
+                        <li><a href="variant-results.html">Results</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2">
+                    <h6 class="fw-bold mb-3">Resources</h6>
+                    <ul class="footer-links">
+                        <li><a href="implementation-library.html">Code Library</a></li>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">Support</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2">
+                    <h6 class="fw-bold mb-3">Account</h6>
+                    <ul class="footer-links">
+                        <li><a href="login.html">Login</a></li>
+                        <li><a href="signup.html">Sign Up</a></li>
+                        <li><a href="#">Settings</a></li>
+                        <li><a href="#">Billing</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom mt-5 pt-4 border-top">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <p class="text-muted mb-0">© 2024 CRO Optimize. All rights reserved.</p>
+                    </div>
+                    <div class="col-md-6 text-md-end">
+                        <div class="footer-bottom-links">
+                            <a href="#">Privacy Policy</a>
+                            <a href="#">Terms of Service</a>
+                            <a href="#">Cookie Policy</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+        // Billing toggle functionality
+        document.getElementById('billingToggle').addEventListener('change', function () {
+            const isAnnual = this.checked;
+            const monthlyPrices = document.querySelectorAll('.monthly-price');
+            const annualPrices = document.querySelectorAll('.annual-price');
+
+            monthlyPrices.forEach(price => {
+                price.style.display = isAnnual ? 'none' : 'inline';
+            });
+
+            annualPrices.forEach(price => {
+                price.style.display = isAnnual ? 'inline' : 'none';
+            });
+        });
+    </script>
+</body>
+
+</html>

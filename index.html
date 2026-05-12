@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRO Optimize - Premium Conversion Rate Optimization</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Manrope:wght@300;400;500;600;700;800&family=Sora:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link href="assets/css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Premium Header -->
+    <header class="navbar-header fixed-top">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid px-4 px-xl-5">
+                <a class="navbar-brand d-flex align-items-center" href="index.html">
+                    <div class="brand-logo">
+                        <i class="bi bi-graph-up-arrow text-primary fs-3"></i>
+                    </div>
+                    <span class="brand-name ms-2 fw-bold">CRO Optimize</span>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <div class="navbar-nav mx-auto d-none d-xl-flex align-items-center">
+                    <a class="nav-link active" href="index.html">Home</a>
+                    <a class="nav-link" href="home2.html">Home 2</a>
+                    <a class="nav-link" href="about.html">About</a>
+                    <a class="nav-link" href="services.html">Services</a>
+                    <a class="nav-link" href="pricing.html">Pricing</a>
+                    <a class="nav-link" href="contact.html">Contact</a>
+                    <a href="dashboard.html" class="btn btn-outline-primary btn-sm ms-2">Dashboard</a>
+                    <a href="login.html" class="btn btn-outline-primary btn-sm ms-2">Login</a>
+                    <button class="btn btn-outline-secondary btn-sm ms-2" id="rtlToggleBtn">RTL</button>
+                    <button class="theme-toggle btn btn-link text-decoration-none ms-3" id="themeToggle">
+                        <i class="bi bi-sun fs-5"></i>
+                    </button>
+                </div>
+
+                <!-- Mobile Hamburger Menu -->
+                <button class="hamburger-menu d-xl-none" id="hamburgerMenu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Mobile Side Menu -->
+        <div class="mobile-side-menu" id="mobileSideMenu">
+            <div class="side-menu-header">
+                <div class="d-flex align-items-center justify-content-between">
+                    <div class="d-flex align-items-center">
+                        <i class="bi bi-graph-up-arrow text-primary fs-3"></i>
+                        <span class="brand-name ms-2 fw-bold">CRO Optimize</span>
+                    </div>
+                    <button class="close-menu" id="closeMenu">
+                        <i class="bi bi-x-lg fs-4"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="side-menu-body">
+                <a href="index.html" class="side-menu-link active">Home</a>
+                <a href="home2.html" class="side-menu-link">Home 2</a>
+                <a href="about.html" class="side-menu-link">About</a>
+                <a href="services.html" class="side-menu-link">Services</a>
+                <a href="pricing.html" class="side-menu-link">Pricing</a>
+                <a href="contact.html" class="side-menu-link">Contact</a>
+                <a href="dashboard.html" class="side-menu-link">Dashboard</a>
+                <div class="side-menu-divider"></div>
+                <button class="rtl-toggle-mobile btn btn-outline-secondary w-100 mb-2" id="rtlToggleMobile">
+                    <i class="bi bi-text-left-right me-2"></i> Toggle RTL
+                </button>
+                <button class="theme-toggle-mobile btn btn-outline-primary w-100 mb-3" id="themeToggleMobile">
+                    <i class="bi bi-sun me-2"></i> Toggle Theme
+                </button>
+                <a href="login.html" class="btn btn-outline-secondary w-100 mb-2">Login</a>
+                <a href="signup.html" class="btn btn-primary w-100 text-white">Sign Up</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section py-5">
+        <div class="container">
+            <!-- Mobile/Tablet: stack image first then text; Desktop: side-by-side -->
+            <div class="row align-items-center g-5" style="min-height: calc(100vh - 80px);">
+
+                <!-- Image column — shows FIRST on mobile via order -->
+                <div class="col-12 col-lg-6 order-1 order-lg-2">
+                    <div class="hero-visual">
+                        <div class="hero-image-container position-relative">
+                            <div class="hero-image-blob"></div>
+                            <img src="assets/images/cro-hero.png" alt="CRO Optimization Process"
+                                class="img-fluid rounded-4 shadow-2xl position-relative z-1 w-100">
+                            <div class="floating-badge badge-1 shadow-lg">
+                                <i class="bi bi-graph-up text-success"></i>
+                                <span>+142% Growth</span>
+                            </div>
+                            <div class="floating-badge badge-2 shadow-lg">
+                                <i class="bi bi-cursor-fill text-primary"></i>
+                                <span>Optimized</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Text column — shows SECOND on mobile, LEFT on desktop -->
+                <div class="col-12 col-lg-6 order-2 order-lg-1">
+                    <div class="hero-content text-center text-lg-start">
+                        <div class="badge bg-primary-subtle text-primary px-3 py-2 mb-4 rounded-pill">
+                            <i class="bi bi-lightning-charge me-2"></i>Premium CRO Services
+                        </div>
+                        <h1 class="display-2 fw-bold mb-4">Optimize Every Click.</h1>
+                        <p class="lead text-muted mb-5">Turn Traffic Into Revenue with data-driven conversion rate
+                            optimization backed by real analytics and enterprise-level A/B testing.</p>
+
+                        <div class="hero-stats mb-5">
+                            <div class="row g-3 justify-content-center justify-content-lg-start">
+                                <div class="col-6 col-sm-4 col-lg-5">
+                                    <div class="stat-item p-3 rounded-3" style="background:rgba(37,99,235,0.06);">
+                                        <h3 class="fw-bold text-primary mb-1">347%</h3>
+                                        <p class="text-muted small mb-0">Avg. Conversion Uplift</p>
+                                    </div>
+                                </div>
+                                <div class="col-6 col-sm-4 col-lg-5">
+                                    <div class="stat-item p-3 rounded-3" style="background:rgba(37,99,235,0.06);">
+                                        <h3 class="fw-bold text-primary mb-1">2.8x</h3>
+                                        <p class="text-muted small mb-0">ROI Generated</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div
+                            class="hero-actions d-flex flex-wrap gap-3 justify-content-center justify-content-lg-start">
+                            <a href="contact.html" class="btn btn-primary btn-lg px-4 py-3">Start Optimization</a>
+                            <a href="dashboard.html" class="btn btn-outline-primary btn-lg px-4 py-3">View Dashboard</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold mb-3">Premium CRO Services</h2>
+                <p class="lead text-muted">Enterprise-level optimization strategies that deliver measurable results</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card h-100">
+                        <div class="service-icon">
+                            <i class="bi bi-funnel text-primary fs-1"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Conversion Funnel Optimization</h4>
+                        <p class="text-muted">Analyze and optimize every stage of your conversion funnel to maximize
+                            user journey efficiency.</p>
+                        <a href="services.html" class="btn btn-link text-primary text-decoration-none">Learn More →</a>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card h-100">
+                        <div class="service-icon">
+                            <i class="bi bi-diagram-3 text-primary fs-1"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">A/B Testing</h4>
+                        <p class="text-muted">Data-driven A/B testing with statistical significance to identify winning
+                            variations.</p>
+                        <a href="ab-testing.html" class="btn btn-link text-primary text-decoration-none">Learn More
+                            →</a>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card h-100">
+                        <div class="service-icon">
+                            <i class="bi bi-laptop text-primary fs-1"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Landing Page Optimization</h4>
+                        <p class="text-muted">Optimize landing pages for maximum conversion rates with proven design
+                            principles.</p>
+                        <a href="services.html" class="btn btn-link text-primary text-decoration-none">Learn More →</a>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card h-100">
+                        <div class="service-icon">
+                            <i class="bi bi-clipboard-check text-primary fs-1"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">UX Audits</h4>
+                        <p class="text-muted">Comprehensive UX audits to identify conversion bottlenecks and
+                            optimization opportunities.</p>
+                        <a href="services.html" class="btn btn-link text-primary text-decoration-none">Learn More →</a>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card h-100">
+                        <div class="service-icon">
+                            <i class="bi bi-geo-alt text-primary fs-1"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Heatmap Analysis</h4>
+                        <p class="text-muted">Advanced heatmap analysis to understand user behavior and interaction
+                            patterns.</p>
+                        <a href="analytics.html" class="btn btn-link text-primary text-decoration-none">Learn More →</a>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card h-100">
+                        <div class="service-icon">
+                            <i class="bi bi-phone text-primary fs-1"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Mobile CRO Optimization</h4>
+                        <p class="text-muted">Specialized mobile optimization to capture and convert mobile traffic
+                            effectively.</p>
+                        <a href="services.html" class="btn btn-link text-primary text-decoration-none">Learn More →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visual Impact Section -->
+    <section class="visual-impact-section py-5 overflow-hidden">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 order-lg-2 mb-5 mb-lg-0">
+                    <div class="visual-content ps-lg-5">
+                        <div class="badge bg-primary-subtle text-primary px-3 py-2 mb-4 rounded-pill">
+                            <i class="bi bi-eye me-2"></i>Data-Driven Strategy
+                        </div>
+                        <h2 class="display-5 fw-bold mb-4">Visualize Your Success with Precision.</h2>
+                        <p class="lead text-muted mb-4">Our advanced CRO dashboard provides deep insights into user
+                            behavior, allowing you to watch your conversion rates soar in real-time. We don't just
+                            guess; we prove it with data.</p>
+
+                        <div class="impact-features mt-5">
+                            <div class="row g-4">
+                                <div class="col-sm-6">
+                                    <div class="impact-item">
+                                        <div class="impact-icon mb-3">
+                                            <i class="bi bi-lightning-fill text-warning fs-3"></i>
+                                        </div>
+                                        <h5 class="fw-bold">Fast Implementation</h5>
+                                        <p class="text-muted small">Deploy tests and see results in days, not months.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="col-sm-6">
+                                    <div class="impact-item">
+                                        <div class="impact-icon mb-3">
+                                            <i class="bi bi-shield-check text-success fs-3"></i>
+                                        </div>
+                                        <h5 class="fw-bold">Reliable Data</h5>
+                                        <p class="text-muted small">Statistically significant results you can trust.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 order-lg-1">
+                    <div class="impact-visual">
+                        <div class="image-wrapper rounded-4 shadow-xl overflow-hidden glass-morphism p-2 bg-white bg-opacity-10"
+                            style="backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.2);">
+                            <img src="assets/images/cro-dashboard.png" alt="CRO Optimization Dashboard"
+                                class="img-fluid rounded-3 w-100 shadow-lg">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Analytics Preview Section -->
+    <section class="analytics-preview py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="analytics-content">
+                        <h2 class="display-5 fw-bold mb-4">Real-Time Analytics & Insights</h2>
+                        <p class="lead text-muted mb-4">Track conversion metrics, monitor A/B test performance, and gain
+                            actionable insights with our premium analytics dashboard.</p>
+
+                        <div class="analytics-features">
+                            <div class="feature-item d-flex align-items-center mb-3">
+                                <i class="bi bi-check-circle-fill text-success me-3"></i>
+                                <span>Conversion rate tracking with funnel visualization</span>
+                            </div>
+                            <div class="feature-item d-flex align-items-center mb-3">
+                                <i class="bi bi-check-circle-fill text-success me-3"></i>
+                                <span>A/B test results with statistical confidence</span>
+                            </div>
+                            <div class="feature-item d-flex align-items-center mb-3">
+                                <i class="bi bi-check-circle-fill text-success me-3"></i>
+                                <span>Heatmap integration and user behavior analysis</span>
+                            </div>
+                            <div class="feature-item d-flex align-items-center mb-3">
+                                <i class="bi bi-check-circle-fill text-success me-3"></i>
+                                <span>Revenue attribution and ROI calculations</span>
+                            </div>
+                        </div>
+
+                        <a href="analytics.html" class="btn btn-primary btn-lg mt-4">View Analytics Dashboard</a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="analytics-visual">
+                        <div class="chart-container">
+                            <div class="chart-header">
+                                <h5 class="fw-bold">Conversion Performance</h5>
+                                <span class="badge bg-success">+24.8%</span>
+                            </div>
+                            <div class="chart-body">
+                                <div class="line-chart">
+                                    <svg viewBox="0 0 400 200" class="w-100">
+                                        <polyline
+                                            points="20,150 60,120 100,130 140,90 180,70 220,85 260,60 300,45 340,50 380,30"
+                                            stroke="#2563EB" stroke-width="3" fill="none" />
+                                        <polyline
+                                            points="20,150 60,120 100,130 140,90 180,70 220,85 260,60 300,45 340,50 380,30 380,200 20,200"
+                                            fill="url(#gradient)" opacity="0.1" />
+                                        <defs>
+                                            <linearGradient id="gradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                                                <stop offset="0%" style="stop-color:#2563EB;stop-opacity:0.3" />
+                                                <stop offset="100%" style="stop-color:#2563EB;stop-opacity:0" />
+                                            </linearGradient>
+                                        </defs>
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Studies Preview -->
+    <section class="case-studies-preview py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold mb-3">Proven Results</h2>
+                <p class="lead text-muted">See how we've helped businesses achieve exceptional conversion rates</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="case-card h-100">
+                        <div class="case-header">
+                            <span class="badge bg-primary mb-3">E-commerce</span>
+                            <h4 class="fw-bold">Fashion Retail Store</h4>
+                        </div>
+                        <div class="case-metrics">
+                            <div class="metric">
+                                <span class="metric-value text-success">+347%</span>
+                                <span class="metric-label">Conversion Rate</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value text-success">$2.4M</span>
+                                <span class="metric-label">Revenue Increase</span>
+                            </div>
+                        </div>
+                        <p class="text-muted">Optimized checkout process and product pages resulting in massive
+                            conversion improvements.</p>
+                        <a href="case-studies.html" class="btn btn-link text-primary text-decoration-none">Read Case
+                            Study →</a>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="case-card h-100">
+                        <div class="case-header">
+                            <span class="badge bg-primary mb-3">SaaS</span>
+                            <h4 class="fw-bold">B2B Software Platform</h4>
+                        </div>
+                        <div class="case-metrics">
+                            <div class="metric">
+                                <span class="metric-value text-success">+189%</span>
+                                <span class="metric-label">Trial Signups</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value text-success">67%</span>
+                                <span class="metric-label">Better ROI</span>
+                            </div>
+                        </div>
+                        <p class="text-muted">Redesigned landing pages and optimized user onboarding flow for higher
+                            conversions.</p>
+                        <a href="case-studies.html" class="btn btn-link text-primary text-decoration-none">Read Case
+                            Study →</a>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="case-card h-100">
+                        <div class="case-header">
+                            <span class="badge bg-primary mb-3">Lead Gen</span>
+                            <h4 class="fw-bold">Financial Services</h4>
+                        </div>
+                        <div class="case-metrics">
+                            <div class="metric">
+                                <span class="metric-value text-success">+276%</span>
+                                <span class="metric-label">Lead Quality</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-value text-success">42%</span>
+                                <span class="metric-label">CPL Reduction</span>
+                            </div>
+                        </div>
+                        <p class="text-muted">Optimized lead capture forms and improved trust signals for better lead
+                            generation.</p>
+                        <a href="case-studies.html" class="btn btn-link text-primary text-decoration-none">Read Case
+                            Study →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section py-5 bg-primary text-white">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h2 class="display-5 fw-bold mb-3">Ready to Optimize Your Conversions?</h2>
+                    <p class="lead mb-0">Join 100+ businesses that have transformed their conversion rates with our
+                        premium CRO services.</p>
+                </div>
+                <div class="col-lg-4 text-lg-end">
+                    <a href="contact.html" class="btn btn-light btn-lg px-5 py-3">Start Free Consultation</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Premium Footer -->
+    <footer class="footer py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="footer-brand">
+                        <a class="navbar-brand d-flex align-items-center mb-3" href="index.html">
+                            <div class="brand-logo">
+                                <i class="bi bi-graph-up-arrow text-primary fs-3"></i>
+                            </div>
+                            <span class="brand-name ms-2 fw-bold">CRO Optimize</span>
+                        </a>
+                        <p class="text-muted">Premium conversion rate optimization services backed by data-driven
+                            insights and enterprise-level expertise.</p>
+                        <div class="social-links">
+                            <a href="#" class="social-link"><i class="bi bi-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="bi bi-linkedin"></i></a>
+                            <a href="#" class="social-link"><i class="bi bi-github"></i></a>
+                            <a href="#" class="social-link"><i class="bi bi-dribbble"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-2">
+                    <h6 class="fw-bold mb-3">Quick Links</h6>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="case-studies.html">Case Studies</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2">
+                    <h6 class="fw-bold mb-3">Dashboard</h6>
+                    <ul class="footer-links">
+                        <li><a href="dashboard.html">Overview</a></li>
+                        <li><a href="analytics.html">Analytics</a></li>
+                        <li><a href="ab-testing.html">A/B Testing</a></li>
+                        <li><a href="variant-results.html">Results</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2">
+                    <h6 class="fw-bold mb-3">Resources</h6>
+                    <ul class="footer-links">
+                        <li><a href="implementation-library.html">Code Library</a></li>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">Support</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2">
+                    <h6 class="fw-bold mb-3">Account</h6>
+                    <ul class="footer-links">
+                        <li><a href="login.html">Login</a></li>
+                        <li><a href="signup.html">Sign Up</a></li>
+                        <li><a href="#">Settings</a></li>
+                        <li><a href="#">Billing</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom mt-5 pt-4 border-top">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <p class="text-muted mb-0">© 2024 CRO Optimize. All rights reserved.</p>
+                    </div>
+                    <div class="col-md-6 text-md-end">
+                        <div class="footer-bottom-links">
+                            <a href="#">Privacy Policy</a>
+                            <a href="#">Terms of Service</a>
+                            <a href="#">Cookie Policy</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

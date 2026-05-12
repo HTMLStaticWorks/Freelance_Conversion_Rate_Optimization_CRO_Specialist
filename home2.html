@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home 2 - CRO Optimize</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Manrope:wght@300;400;500;600;700;800&family=Sora:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link href="assets/css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Premium Header -->
+    <header class="navbar-header fixed-top">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid px-4 px-xl-5">
+                <a class="navbar-brand d-flex align-items-center" href="index.html">
+                    <div class="brand-logo">
+                        <i class="bi bi-graph-up-arrow text-primary fs-3"></i>
+                    </div>
+                    <span class="brand-name ms-2 fw-bold">CRO Optimize</span>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <div class="navbar-nav mx-auto d-none d-xl-flex align-items-center">
+                    <a class="nav-link" href="index.html">Home</a>
+                    <a class="nav-link active" href="home2.html">Home 2</a>
+                    <a class="nav-link" href="about.html">About</a>
+                    <a class="nav-link" href="services.html">Services</a>
+                    <a class="nav-link" href="pricing.html">Pricing</a>
+                    <a class="nav-link" href="contact.html">Contact</a>
+                    <a href="dashboard.html" class="btn btn-outline-primary btn-sm ms-2">Dashboard</a>
+                    <a href="login.html" class="btn btn-outline-primary btn-sm ms-2">Login</a>
+                    <button class="btn btn-outline-secondary btn-sm ms-2" id="rtlToggle">RTL</button>
+                    <button class="theme-toggle btn btn-link text-decoration-none ms-3" id="themeToggle">
+                        <i class="bi bi-sun fs-5"></i>
+                    </button>
+                </div>
+
+                <!-- Mobile Hamburger Menu -->
+                <button class="hamburger-menu d-xl-none" id="hamburgerMenu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Mobile Side Menu -->
+        <div class="mobile-side-menu" id="mobileSideMenu">
+            <div class="side-menu-header">
+                <div class="d-flex align-items-center justify-content-between">
+                    <div class="d-flex align-items-center">
+                        <i class="bi bi-graph-up-arrow text-primary fs-3"></i>
+                        <span class="brand-name ms-2 fw-bold">CRO Optimize</span>
+                    </div>
+                    <button class="close-menu" id="closeMenu">
+                        <i class="bi bi-x-lg fs-4"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="side-menu-body">
+                <a href="index.html" class="side-menu-link">Home</a>
+                <a href="home2.html" class="side-menu-link active">Home 2</a>
+                <a href="about.html" class="side-menu-link">About</a>
+                <a href="services.html" class="side-menu-link">Services</a>
+                <a href="pricing.html" class="side-menu-link">Pricing</a>
+                <a href="contact.html" class="side-menu-link">Contact</a>
+                <a href="dashboard.html" class="side-menu-link">Dashboard</a>
+                <div class="side-menu-divider"></div>
+                <button class="rtl-toggle-mobile btn btn-outline-secondary w-100 mb-2" id="rtlToggleMobile">
+                    <i class="bi bi-text-left-right me-2"></i> Toggle RTL
+                </button>
+                <button class="theme-toggle-mobile btn btn-outline-primary w-100 mb-3" id="themeToggleMobile">
+                    <i class="bi bi-sun me-2"></i> Toggle Theme
+                </button>
+                <a href="login.html" class="btn btn-outline-secondary w-100 mb-2">Login</a>
+                <a href="signup.html" class="btn btn-primary w-100 text-white">Sign Up</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Section 1: Strategic Planning -->
+    <section class="showcase-section py-5 vh-100 d-flex align-items-center">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="showcase-image-wrapper p-2 rounded-4 shadow-xl glass-morphism bg-white bg-opacity-10">
+                        <img src="assets/images/h2-1.png" alt="Strategic Planning"
+                            class="img-fluid rounded-3 w-100 hero-animate">
+                    </div>
+                </div>
+                <div class="col-lg-6 ps-lg-5">
+                    <div class="badge bg-primary-subtle text-primary px-3 py-2 mb-4 rounded-pill">Phase 01</div>
+                    <h2 class="display-4 fw-bold mb-4">Strategic Architecture & Planning</h2>
+                    <p class="lead text-muted mb-5">We begin by mapping out your entire user journey. Our strategists
+                        use advanced modeling to identify the highest leverage points for conversion optimization before
+                        a single test is run.</p>
+                    <a href="services.html" class="btn btn-primary btn-lg px-5 py-3">Explore Strategy</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Behavioral Analysis -->
+    <section class="showcase-section py-5 vh-100 d-flex align-items-center bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 order-lg-2 mb-4 mb-lg-0">
+                    <div class="showcase-image-wrapper p-2 rounded-4 shadow-xl glass-morphism bg-white bg-opacity-10">
+                        <img src="assets/images/h2-2.png" alt="Behavioral Analysis" class="img-fluid rounded-3 w-100">
+                    </div>
+                </div>
+                <div class="col-lg-6 order-lg-1 pe-lg-5">
+                    <div class="badge bg-success-subtle text-success px-3 py-2 mb-4 rounded-pill">Phase 02</div>
+                    <h2 class="display-4 fw-bold mb-4">Deep Behavioral Analysis</h2>
+                    <p class="lead text-muted mb-5">Understand the 'Why' behind every click. We deploy heatmaps, session
+                        recordings, and eye-tracking technology to witness exactly where users hesitate and where they
+                        convert.</p>
+                    <a href="analytics.html" class="btn btn-success btn-lg px-5 py-3">View Heatmaps</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Advanced A/B Testing -->
+    <section class="showcase-section py-5 vh-100 d-flex align-items-center">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="showcase-image-wrapper p-2 rounded-4 shadow-xl glass-morphism bg-white bg-opacity-10">
+                        <img src="assets/images/h2-3.png" alt="A/B Testing" class="img-fluid rounded-3 w-100">
+                    </div>
+                </div>
+                <div class="col-lg-6 ps-lg-5">
+                    <div class="badge bg-warning-subtle text-warning px-3 py-2 mb-4 rounded-pill">Phase 03</div>
+                    <h2 class="display-4 fw-bold mb-4">Scientific A/B Experimentation</h2>
+                    <p class="lead text-muted mb-5">Never guess again. Our proprietary testing framework runs hundreds
+                        of micro-experiments simultaneously, using Bayesian statistics to determine winners with 99%
+                        confidence.</p>
+                    <a href="ab-testing.html" class="btn btn-warning btn-lg px-5 py-3 text-white">Review Tests</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Funnel Architecture -->
+    <section class="showcase-section py-5 vh-100 d-flex align-items-center bg-dark text-white">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 order-lg-2 mb-4 mb-lg-0">
+                    <div class="showcase-image-wrapper p-2 rounded-4 shadow-xl glass-morphism bg-white bg-opacity-20"
+                        style="border-color: rgba(255,255,255,0.1);">
+                        <img src="assets/images/h2-4.png" alt="Funnel Architecture"
+                            class="img-fluid rounded-3 w-100 shadow-lg">
+                    </div>
+                </div>
+                <div class="col-lg-6 order-lg-1 pe-lg-5">
+                    <div class="badge bg-info-subtle text-info px-3 py-2 mb-4 rounded-pill">Phase 04</div>
+                    <h2 class="display-4 fw-bold mb-4 text-white">Next-Gen Funnel Engineering</h2>
+                    <p class="lead text-white-50 mb-5">We reconstruct your checkout flows and lead magnets into
+                        frictionless conversion machines. By removing cognitive load, we transform browsers into loyal
+                        customers instantly.</p>
+                    <a href="services.html" class="btn btn-info btn-lg px-5 py-3 text-white">Optimize Funnel</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Real-Time Insights -->
+    <section class="showcase-section py-5 vh-100 d-flex align-items-center">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="showcase-image-wrapper p-2 rounded-4 shadow-xl glass-morphism bg-white bg-opacity-10">
+                        <img src="assets/images/h2-5.png" alt="Real-Time Insights" class="img-fluid rounded-3 w-100">
+                    </div>
+                </div>
+                <div class="col-lg-6 ps-lg-5">
+                    <div class="badge bg-danger-subtle text-danger px-3 py-2 mb-4 rounded-pill">Phase 05</div>
+                    <h2 class="display-4 fw-bold mb-4">Live Performance Monitoring</h2>
+                    <p class="lead text-muted mb-5">Stay ahead of the curve with our real-time dashboard. Monitor
+                        conversion velocity, revenue impact, and customer sentiment as they happen across all your
+                        platforms.</p>
+                    <a href="dashboard.html" class="btn btn-danger btn-lg px-5 py-3">Enter Dashboard</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Scalable Growth -->
+    <section class="showcase-section py-5 vh-100 d-flex align-items-center bg-primary-subtle">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 order-lg-2 mb-4 mb-lg-0">
+                    <div class="showcase-image-wrapper p-2 rounded-4 shadow-xl glass-morphism bg-white bg-opacity-10">
+                        <img src="assets/images/h2-6.png" alt="Scalable Growth" class="img-fluid rounded-3 w-100">
+                    </div>
+                </div>
+                <div class="col-lg-6 order-lg-1 pe-lg-5">
+                    <div class="badge bg-primary text-white px-3 py-2 mb-4 rounded-pill">Phase 06</div>
+                    <h2 class="display-4 fw-bold mb-4">Sustainable Growth Scaling</h2>
+                    <p class="lead text-muted mb-5">Once we find the winning combinations, we scale them. Our system
+                        ensures your growth is not just a spike, but a consistent, upward trajectory for years to come.
+                    </p>
+                    <a href="contact.html" class="btn btn-primary btn-lg px-5 py-3">Scale Your Business</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Premium Footer -->
+    <footer class="footer py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="footer-brand">
+                        <a class="navbar-brand d-flex align-items-center mb-3" href="index.html">
+                            <div class="brand-logo">
+                                <i class="bi bi-graph-up-arrow text-primary fs-3"></i>
+                            </div>
+                            <span class="brand-name ms-2 fw-bold">CRO Optimize</span>
+                        </a>
+                        <p class="text-muted">Premium conversion rate optimization services backed by data-driven
+                            insights and enterprise-level expertise.</p>
+                        <div class="social-links">
+                            <a href="#" class="social-link"><i class="bi bi-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="bi bi-linkedin"></i></a>
+                            <a href="#" class="social-link"><i class="bi bi-github"></i></a>
+                            <a href="#" class="social-link"><i class="bi bi-dribbble"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-2">
+                    <h6 class="fw-bold mb-3">Quick Links</h6>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2">
+                    <h6 class="fw-bold mb-3">Dashboard</h6>
+                    <ul class="footer-links">
+                        <li><a href="dashboard.html">Overview</a></li>
+                        <li><a href="#">Analytics</a></li>
+                        <li><a href="#">A/B Testing</a></li>
+                        <li><a href="#">Results</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2">
+                    <h6 class="fw-bold mb-3">Resources</h6>
+                    <ul class="footer-links">
+                        <li><a href="#">Code Library</a></li>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">Support</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2">
+                    <h6 class="fw-bold mb-3">Account</h6>
+                    <ul class="footer-links">
+                        <li><a href="login.html">Login</a></li>
+                        <li><a href="signup.html">Sign Up</a></li>
+                        <li><a href="#">Settings</a></li>
+                        <li><a href="#">Billing</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom mt-5 pt-4 border-top">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <p class="text-muted mb-0">© 2024 CRO Optimize. All rights reserved.</p>
+                    </div>
+                    <div class="col-md-6 text-md-end">
+                        <div class="footer-bottom-links">
+                            <a href="#">Privacy Policy</a>
+                            <a href="#">Terms of Service</a>
+                            <a href="#">Cookie Policy</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

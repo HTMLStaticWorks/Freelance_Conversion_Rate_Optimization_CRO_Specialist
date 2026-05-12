@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - CRO Optimize</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Manrope:wght@300;400;500;600;700;800&family=Sora:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link href="assets/css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Premium Header -->
+    <header class="navbar-header fixed-top">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid px-4 px-xl-5">
+                <a class="navbar-brand d-flex align-items-center" href="index.html">
+                    <div class="brand-logo">
+                        <i class="bi bi-graph-up-arrow text-primary fs-3"></i>
+                    </div>
+                    <span class="brand-name ms-2 fw-bold">CRO Optimize</span>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <div class="navbar-nav mx-auto d-none d-xl-flex align-items-center">
+                    <a class="nav-link" href="index.html">Home</a>
+                    <a class="nav-link" href="home2.html">Home 2</a>
+                    <a class="nav-link" href="about.html">About</a>
+                    <a class="nav-link" href="services.html">Services</a>
+                    <a class="nav-link" href="pricing.html">Pricing</a>
+                    <a class="nav-link active" href="contact.html">Contact</a>
+                    <a href="dashboard.html" class="btn btn-outline-primary btn-sm ms-2">Dashboard</a>
+                    <a href="login.html" class="btn btn-outline-primary btn-sm ms-2">Login</a>
+                    <button class="btn btn-outline-secondary btn-sm ms-2" id="rtlToggle">RTL</button>
+                    <button class="theme-toggle btn btn-link text-decoration-none ms-3" id="themeToggle">
+                        <i class="bi bi-sun fs-5"></i>
+                    </button>
+                </div>
+
+                <!-- Mobile Hamburger Menu -->
+                <button class="hamburger-menu d-xl-none" id="hamburgerMenu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Mobile Side Menu -->
+        <div class="mobile-side-menu" id="mobileSideMenu">
+            <div class="side-menu-header">
+                <div class="d-flex align-items-center justify-content-between">
+                    <div class="d-flex align-items-center">
+                        <i class="bi bi-graph-up-arrow text-primary fs-3"></i>
+                        <span class="brand-name ms-2 fw-bold">CRO Optimize</span>
+                    </div>
+                    <button class="close-menu" id="closeMenu">
+                        <i class="bi bi-x-lg fs-4"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="side-menu-body">
+                <a href="index.html" class="side-menu-link">Home</a>
+                <a href="home2.html" class="side-menu-link">Home 2</a>
+                <a href="about.html" class="side-menu-link">About</a>
+                <a href="services.html" class="side-menu-link">Services</a>
+                <a href="pricing.html" class="side-menu-link">Pricing</a>
+                <a href="contact.html" class="side-menu-link active">Contact</a>
+                <a href="dashboard.html" class="side-menu-link">Dashboard</a>
+                <div class="side-menu-divider"></div>
+                <button class="rtl-toggle-mobile btn btn-outline-secondary w-100 mb-2" id="rtlToggleMobile">
+                    <i class="bi bi-text-left-right me-2"></i> Toggle RTL
+                </button>
+                <button class="theme-toggle-mobile btn btn-outline-primary w-100 mb-3" id="themeToggleMobile">
+                    <i class="bi bi-sun me-2"></i> Toggle Theme
+                </button>
+                <a href="login.html" class="btn btn-outline-secondary w-100 mb-2">Login</a>
+                <a href="signup.html" class="btn btn-primary w-100 text-white">Sign Up</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Section 1: Contact Hero & Social Connect -->
+    <section
+        class="contact-hero-premium py-5 min-vh-50 d-flex align-items-center bg-dark text-white position-relative overflow-hidden">
+        <div class="hero-bg-accent position-absolute top-0 end-0 w-50 h-100 bg-primary opacity-5"
+            style="transform: skewX(-15deg) translateX(25%);"></div>
+        <div class="container position-relative z-1">
+            <div class="row justify-content-center text-center">
+                <div class="col-lg-8">
+                    <div class="badge bg-primary-subtle text-primary px-3 py-2 mb-4 rounded-pill">Available 24/7</div>
+                    <h1 class="display-2 fw-bold mb-4">Let's Build Something <br><span
+                            class="text-primary text-gradient">Exceptional.</span></h1>
+                    <p class="lead text-white-50 mb-5">Connect with our global team of optimization experts. We're ready
+                        to transform your data into a growth engine.</p>
+
+                    <div class="social-connectivity d-flex flex-wrap justify-content-center gap-3 gap-md-4">
+                        <a href="#" class="social-icon-btn ripple" title="Twitter"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" class="social-icon-btn ripple" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" class="social-icon-btn ripple" title="GitHub"><i class="bi bi-github"></i></a>
+                        <a href="#" class="social-link-pill ripple">
+                            <i class="bi bi-envelope-fill me-2"></i>
+                            <span>hello@crooptimize.com</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Global Presence & Map -->
+    <section class="location-section py-5 bg-light">
+        <div class="container py-5">
+            <div class="row g-4 align-items-stretch">
+                <!-- Map Column -->
+                <div class="col-lg-7">
+                    <div class="map-container-premium rounded-4 overflow-hidden shadow-2xl h-100 position-relative">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.8359487389274!2d-122.41941552345678!3d37.77492951234567!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085809c6c8f4459%3A0xb10ed6d9b5050c62!2sSan%20Francisco%2C%20CA!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus"
+                            width="100%" height="100%" style="border:0; min-height: 450px;" allowfullscreen=""
+                            loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                        <div class="map-overlay-badge position-absolute top-0 start-0 m-4">
+                            <div class="badge bg-dark bg-opacity-75 blur-sm text-white px-3 py-2 rounded-pill">
+                                <i class="bi bi-geo-alt-fill text-primary me-2"></i>HQ: San Francisco
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Info Column -->
+                <div class="col-lg-5">
+                    <div class="d-flex flex-column gap-4 h-100">
+                        <div
+                            class="contact-glass-card p-4 rounded-4 bg-white shadow-sm border border-white-opacity-10 transition-all hover-translate-y">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="icon-wrap bg-primary-subtle text-primary p-3 rounded-circle me-3">
+                                    <i class="bi bi-geo-alt fs-4"></i>
+                                </div>
+                                <h4 class="fw-bold m-0">Corporate HQ</h4>
+                            </div>
+                            <p class="text-muted m-0">1234 Conversion Street, Level 4<br>San Francisco, CA 94102, USA
+                            </p>
+                        </div>
+
+                        <div
+                            class="contact-glass-card p-4 rounded-4 bg-white shadow-sm border border-white-opacity-10 transition-all hover-translate-y">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="icon-wrap bg-success-subtle text-success p-3 rounded-circle me-3">
+                                    <i class="bi bi-telephone fs-4"></i>
+                                </div>
+                                <h4 class="fw-bold m-0">Client Support</h4>
+                            </div>
+                            <p class="text-muted m-0 fw-bold">+1 (555) 123-4567</p>
+                            <p class="tiny text-muted m-0">Mon - Fri: 9:00 AM - 6:00 PM PST</p>
+                        </div>
+
+                        <div
+                            class="contact-glass-card p-4 rounded-4 bg-primary text-white shadow-xl flex-grow-1 d-flex flex-column justify-content-center position-relative overflow-hidden">
+                            <div class="position-absolute bottom-0 end-0 p-3 opacity-10">
+                                <i class="bi bi-chat-dots display-1"></i>
+                            </div>
+                            <h3 class="fw-bold mb-3">Ready to scale?</h3>
+                            <p class="mb-4 opacity-75">Join our weekly newsletter for exclusive CRO strategies and case
+                                studies.</p>
+                            <div class="input-group">
+                                <input type="email"
+                                    class="form-control bg-white bg-opacity-20 border-0 text-white placeholder-white"
+                                    placeholder="Enter your email">
+                                <button class="btn btn-light px-4">Join</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Premium Footer -->
+    <footer class="footer py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="footer-brand">
+                        <a class="navbar-brand d-flex align-items-center mb-4" href="index.html">
+                            <div class="brand-logo">
+                                <i class="bi bi-graph-up-arrow text-primary fs-3"></i>
+                            </div>
+                            <span class="brand-name ms-2 fw-bold">CRO Optimize</span>
+                        </a>
+                        <p class="text-muted">Premium conversion rate optimization services backed by data-driven
+                            insights and enterprise-level expertise.</p>
+                        <div class="social-links">
+                            <a href="#" class="social-link"><i class="bi bi-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="bi bi-linkedin"></i></a>
+                            <a href="#" class="social-link"><i class="bi bi-github"></i></a>
+                            <a href="#" class="social-link"><i class="bi bi-dribbble"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-2">
+                    <h6 class="fw-bold mb-3">Quick Links</h6>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="case-studies.html">Case Studies</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2">
+                    <h6 class="fw-bold mb-3">Dashboard</h6>
+                    <ul class="footer-links">
+                        <li><a href="dashboard.html">Overview</a></li>
+                        <li><a href="analytics.html">Analytics</a></li>
+                        <li><a href="ab-testing.html">A/B Testing</a></li>
+                        <li><a href="variant-results.html">Results</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2">
+                    <h6 class="fw-bold mb-3">Resources</h6>
+                    <ul class="footer-links">
+                        <li><a href="implementation-library.html">Code Library</a></li>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">Support</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2">
+                    <h6 class="fw-bold mb-3">Account</h6>
+                    <ul class="footer-links">
+                        <li><a href="login.html">Login</a></li>
+                        <li><a href="signup.html">Sign Up</a></li>
+                        <li><a href="#">Settings</a></li>
+                        <li><a href="#">Billing</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom mt-5 pt-4 border-top">
+                <div class="row align-items-center">
+                    <div class="col-md-6">
+                        <p class="text-muted mb-0">© 2024 CRO Optimize. All rights reserved.</p>
+                    </div>
+                    <div class="col-md-6 text-md-end">
+                        <div class="footer-bottom-links">
+                            <a href="#">Privacy Policy</a>
+                            <a href="#">Terms of Service</a>
+                            <a href="#">Cookie Policy</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+        // Newsletter join simulation
+        document.querySelector('.location-section .btn-light').addEventListener('click', function () {
+            const email = this.previousElementSibling.value;
+            if (email && email.includes('@')) {
+                Utils.showNotification('Successfully joined the newsletter!', 'success');
+                this.previousElementSibling.value = '';
+            } else {
+                Utils.showNotification('Please enter a valid email address.', 'error');
+            }
+        });
+
+        // Social icon interaction
+        document.querySelectorAll('.social-icon-btn').forEach(btn => {
+            btn.addEventListener('click', function (e) {
+                e.preventDefault();
+                Utils.showNotification(`Connecting to ${this.getAttribute('title')}...`, 'info');
+            });
+        });
+    </script>
+</body>
+
+</html>

@@ -419,3 +419,28 @@ body.dashboard-body {
     box-shadow: 0 0 0 0 rgba(16, 185, 129, 0);
   }
 }
+
+/* ===== Dashboard RTL Fixes ===== */
+[dir="rtl"] .menu-item i {
+  margin-right: 0 !important;
+  margin-left: 1rem !important;
+}
+
+[dir="rtl"] .sidebar-brand a {
+  gap: 0.5rem !important;
+}
+
+[dir="rtl"] .sidebar-brand .brand-name {
+  margin: 0 !important;
+}
+
+[dir="rtl"] .menu-label {
+  padding-left: 0 !important;
+  padding-right: 0.75rem !important;
+}
+
+[dir="rtl"] .p-info {
+  margin-right: 0 !important;
+  margin-left: 1.5rem !important;
+}
+

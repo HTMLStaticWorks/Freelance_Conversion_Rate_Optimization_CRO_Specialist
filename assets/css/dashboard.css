@@ -367,6 +367,41 @@ body.dashboard-body {
   }
 }
 
+@media (max-width: 1024px) {
+  #panel-overview .overview-toolbar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  #panel-overview .overview-cta {
+    padding: 0.55rem 1rem !important;
+    margin-left: 0 !important;
+    font-size: 0.9rem;
+  }
+
+  #panel-overview .date-selector {
+    padding: 0.35rem 0.6rem !important;
+  }
+}
+
+@media (max-width: 360px) {
+  #panel-overview .overview-toolbar {
+    justify-content: flex-start;
+  }
+
+  #panel-overview .overview-cta {
+    padding: 0.45rem 0.8rem !important;
+    font-size: 0.82rem;
+  }
+
+  #panel-overview .date-selector {
+    padding: 0.3rem 0.5rem !important;
+  }
+}
+
 .status-indicator.paused {
   background: var(--warning-yellow);
 }

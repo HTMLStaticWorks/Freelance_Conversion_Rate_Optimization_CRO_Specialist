@@ -51,6 +51,40 @@ class ThemeManager {
     }
 }
 
+// ===== RTL Toggle =====
+class RTLManager {
+    constructor() {
+        this.html = document.documentElement;
+        this.rtlToggleDesktop = document.getElementById('rtlToggleBtn') || document.getElementById('rtlToggle');
+        this.rtlToggleMobile = document.getElementById('rtlToggleMobile');
+        this.init();
+    }
+
+    init() {
+        const savedDirection = localStorage.getItem('dir') || 'ltr';
+        this.setDirection(savedDirection);
+
+        if (this.rtlToggleDesktop) {
+            this.rtlToggleDesktop.addEventListener('click', () => this.toggleDirection());
+        }
+
+        if (this.rtlToggleMobile) {
+            this.rtlToggleMobile.addEventListener('click', () => this.toggleDirection());
+        }
+    }
+
+    setDirection(direction) {
+        this.html.setAttribute('dir', direction);
+        localStorage.setItem('dir', direction);
+    }
+
+    toggleDirection() {
+        const currentDirection = this.html.getAttribute('dir') || 'ltr';
+        const newDirection = currentDirection === 'rtl' ? 'ltr' : 'rtl';
+        this.setDirection(newDirection);
+    }
+}
+
 // ===== Mobile Menu =====
 class MobileMenu {
     constructor() {
@@ -580,6 +614,7 @@ class TooltipManager {
 document.addEventListener('DOMContentLoaded', () => {
     // Initialize all components
     new ThemeManager();
+    new RTLManager();
     new MobileMenu();
     new SmoothScroll();
     new AnimationObserver();

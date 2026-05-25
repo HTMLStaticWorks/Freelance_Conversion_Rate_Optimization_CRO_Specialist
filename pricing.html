@@ -22,6 +22,27 @@
         html:not([data-theme="dark"]) .feature-matrix p.text-muted {
             color: #64748B !important;
         }
+
+        @media (min-width: 992px) and (max-width: 1024px) {
+            .pricing-hero .starter-cta {
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                white-space: nowrap;
+                text-align: center;
+            }
+        }
+
+        @media (max-width: 360px) {
+            .pricing-hero .recommended-cta {
+                top: 0.75rem !important;
+                right: 0.75rem !important;
+                margin: 0 !important;
+                padding: 0.35rem 0.75rem !important;
+                font-size: 0.65rem !important;
+                line-height: 1;
+            }
+        }
     </style>
 
 <body>
@@ -116,14 +137,14 @@
                             <li class="mb-3"><i class="bi bi-check2 text-primary me-2"></i> 5 Core A/B Tests</li>
                             <li class="mb-3"><i class="bi bi-check2 text-primary me-2"></i> Basic Funnel Audit</li>
                         </ul>
-                        <a href="#" class="btn btn-outline-primary btn-lg rounded-pill">Choose Starter</a>
+                        <a href="#" class="btn btn-outline-primary btn-lg rounded-pill starter-cta">Choose Starter</a>
                     </div>
                 </div>
                 <div class="col-lg-4">
                     <div
                         class="pricing-glass-card p-5 rounded-4 bg-white border border-primary border-3 h-100 d-flex flex-column position-relative text-center text-lg-start shadow">
                         <span
-                            class="badge bg-primary position-absolute top-0 end-0 m-4 py-2 px-3 rounded-pill">Recommended</span>
+                            class="badge bg-primary position-absolute top-0 end-0 m-4 py-2 px-3 rounded-pill recommended-cta">Recommended</span>
                         <h4 class="fw-bold mb-2">Accelerator</h4>
                         <div class="display-4 fw-bold mb-3 text-primary">$1,299 <small
                                 class="fs-6 text-muted">/mo</small></div>

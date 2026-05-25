@@ -5,6 +5,8 @@
   /* Light Mode Colors */
   --pure-white: #FFFFFF;
   --soft-gray: #F5F7FA;
+  --section-alt-light: #FFF4F7;
+  --section-alt-dark: #F5F7FA;
   --premium-blue: #2563EB;
   --analytics-cyan: #06B6D4;
   --saas-navy: #1E293B;
@@ -47,8 +49,9 @@
 
 /* Dark Mode Variables */
 [data-theme="dark"] {
-  --pure-white: #0B0F19;
+  --pure-white: #000000;
   --soft-gray: #111827;
+  --section-alt-dark: #111827;
   --premium-blue: #3B82F6;
   --analytics-cyan: #22D3EE;
   --saas-navy: #F1F5F9;
@@ -88,6 +91,15 @@ html {
   color: var(--muted-gray);
 }
 
+[data-theme="dark"] section {
+  background-color: #000000 !important;
+  background-image: none !important;
+}
+
+[data-theme="dark"] section:nth-of-type(even) {
+  background-color: var(--section-alt-dark) !important;
+}
+
 /* ===== Typography ===== */
 h1,
 h2,
@@ -104,7 +116,7 @@ h6 {
 
 [data-theme="dark"] .bg-white,
 [data-theme="dark"] .bg-light {
-  background-color: var(--soft-gray) !important;
+  background-color: var(--section-alt-dark) !important;
 }
 
 [data-theme="dark"] .bg-white h1, [data-theme="dark"] .bg-white h2, [data-theme="dark"] .bg-white h3, [data-theme="dark"] .bg-white h4, [data-theme="dark"] .bg-white h5, [data-theme="dark"] .bg-white h6,
@@ -1687,12 +1699,12 @@ h6 {
 }
 
 .bg-light {
-  background-color: var(--soft-gray) !important;
+  background-color: var(--section-alt-light) !important;
   color: var(--saas-navy) !important;
 }
 
 [data-theme="dark"] .bg-light {
-  background-color: var(--saas-navy) !important;
+  background-color: var(--section-alt-dark) !important;
   color: var(--muted-gray) !important;
 }
 
@@ -1753,6 +1765,18 @@ h6 {
     flex-direction: column;
     gap: 1rem;
     text-align: center;
+  }
+
+  .analytics-preview .btn.btn-lg {
+    padding: 0.75rem 1.25rem;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .analytics-preview .btn.btn-lg {
+    padding: 0.625rem 1rem;
+    font-size: 0.95rem;
   }
 }
 
@@ -1862,7 +1886,7 @@ h6 {
 }
 
 .bg-light {
-  background-color: var(--soft-gray) !important;
+  background-color: var(--section-alt-light) !important;
 }
 
 .border-primary {
@@ -1966,7 +1990,7 @@ select:focus {
 [data-theme="dark"] .showcase-section.bg-light,
 [data-theme="dark"] .service-showcase.bg-light,
 [data-theme="dark"] .about-showcase.bg-light {
-  background-color: var(--pure-white) !important;
+  background-color: var(--section-alt-dark) !important;
 }
 
 [data-theme="dark"] .showcase-section.bg-primary-subtle {
@@ -2034,7 +2058,7 @@ select:focus {
 }
 
 [data-theme="dark"] .about-showcase.bg-light {
-  background-color: var(--soft-gray) !important;
+  background-color: var(--section-alt-dark) !important;
 }
 
 [data-theme="dark"] .impact-stat {
@@ -2077,6 +2101,27 @@ select:focus {
 /* ===== Service Page Unique Layouts ===== */
 .service-showcase {
   transition: all var(--transition-normal);
+}
+
+[data-theme="dark"] .service-experimentation {
+  background: linear-gradient(135deg, #111827 0%, #1f2937 100%) !important;
+}
+
+[data-theme="dark"] .service-experimentation h2 {
+  color: #f8fafc !important;
+}
+
+[data-theme="dark"] .service-experimentation .lead {
+  color: #cbd5e1 !important;
+}
+
+[data-theme="dark"] .service-experimentation .metric-block {
+  background: #0f172a !important;
+  border-color: rgba(255, 255, 255, 0.12) !important;
+}
+
+[data-theme="dark"] .service-experimentation .metric-block .text-muted {
+  color: #94a3b8 !important;
 }
 
 .service-image-stack {
@@ -2366,4 +2411,43 @@ select:focus {
 
 [data-theme="dark"] .dark-text-white {
   color: white !important;
+}
+
+@media (max-width: 1024px) {
+  .ready-scale-card {
+    padding: 1.5rem !important;
+  }
+
+  .ready-scale-card .input-group .btn {
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .ready-scale-card {
+    padding: 1.25rem !important;
+  }
+
+  .ready-scale-card .input-group .btn {
+    padding-left: 0.9rem !important;
+    padding-right: 0.9rem !important;
+  }
+}
+
+@media (max-width: 360px) {
+  .ready-scale-card {
+    padding: 1rem !important;
+  }
+
+  .ready-scale-card .input-group .form-control,
+  .ready-scale-card .input-group .btn {
+    font-size: 0.95rem;
+  }
+
+  .ready-scale-card .input-group .btn {
+    padding-left: 0.8rem !important;
+    padding-right: 0.8rem !important;
+    white-space: nowrap;
+  }
 }

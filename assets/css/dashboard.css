@@ -45,7 +45,7 @@ body.dashboard-body {
 .sidebar-brand .brand-name {
     font-family: var(--font-display);
     font-size: 1.25rem;
-    font-weight: 800;
+    font-weight: 550;
     color: var(--saas-navy) !important;
     transition: all 0.3s ease;
 }
@@ -70,7 +70,7 @@ body.dashboard-body {
   text-transform: uppercase;
   letter-spacing: 1.5px;
   color: var(--dash-text-muted);
-  font-weight: 700;
+  font-weight: 550;
   margin-bottom: 1rem;
   padding-left: 0.75rem;
 }
@@ -215,12 +215,12 @@ body.dashboard-body {
 
 .stat-data .label {
   font-size: 0.8rem;
-  font-weight: 600;
+  font-weight: 550;
   color: var(--dash-text-muted);
 }
 
 .stat-data .value {
-  font-weight: 800;
+  font-weight: 550;
   margin: 0.25rem 0;
   font-family: 'Outfit', sans-serif;
 }

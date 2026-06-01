@@ -108,7 +108,7 @@ h4,
 h5,
 h6 {
   font-family: var(--font-display);
-  font-weight: 700;
+  font-weight: 550;
   line-height: 1.2;
   color: var(--saas-navy);
   transition: color var(--transition-normal);
@@ -305,7 +305,7 @@ h6 {
 .auth-title {
   font-family: var(--font-display);
   font-size: 1.75rem;
-  font-weight: 800;
+  font-weight: 550;
   margin-bottom: 0.5rem;
   letter-spacing: -0.025em;
 }
@@ -380,7 +380,7 @@ h6 {
   border-radius: 14px;
   background: var(--pure-white);
   border: 1px solid rgba(0, 0, 0, 0.05);
-  font-weight: 700;
+  font-weight: 550;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -415,7 +415,7 @@ h6 {
 .navbar-brand {
   font-family: var(--font-display);
   font-size: 1.5rem;
-  font-weight: 800;
+  font-weight: 550;
   color: var(--premium-blue) !important;
   text-decoration: none;
   transition: transform var(--transition-fast);
@@ -616,7 +616,7 @@ h6 {
 .stat-item h3 {
   font-family: var(--font-display);
   font-size: 2rem;
-  font-weight: 800;
+  font-weight: 550;
   color: var(--premium-blue);
   margin-bottom: 0.25rem;
 }
@@ -842,7 +842,7 @@ h6 {
 .metric-value {
   font-family: var(--font-display);
   font-size: 1.5rem;
-  font-weight: 700;
+  font-weight: 550;
   color: var(--success-green);
   margin-bottom: 0.25rem;
 }
@@ -1061,7 +1061,7 @@ h6 {
   display: block;
   font-family: var(--font-display);
   font-size: 1.5rem;
-  font-weight: 700;
+  font-weight: 550;
   margin-bottom: 0.25rem;
 }
 
@@ -1164,7 +1164,7 @@ h6 {
   display: block;
   font-family: var(--font-display);
   font-size: 1.25rem;
-  font-weight: 700;
+  font-weight: 550;
   color: var(--premium-blue);
   margin-bottom: 0.25rem;
 }
@@ -1200,7 +1200,7 @@ h6 {
   justify-content: center;
   font-family: var(--font-display);
   font-size: 1.5rem;
-  font-weight: 700;
+  font-weight: 550;
   margin: 0 auto 1.5rem;
   position: relative;
   z-index: 2;
@@ -1265,7 +1265,7 @@ h6 {
   align-items: center;
   justify-content: center;
   font-family: var(--font-display);
-  font-weight: 700;
+  font-weight: 550;
   margin-right: 1rem;
   flex-shrink: 0;
 }
@@ -1518,7 +1518,7 @@ h6 {
 .footer h6 {
   color: var(--saas-navy);
   margin-bottom: 1rem;
-  font-weight: 600;
+  font-weight: 550;
 }
 
 [data-theme="dark"] .footer h6 {
